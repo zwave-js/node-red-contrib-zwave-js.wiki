@@ -8,7 +8,7 @@
 * [Z-Wave Device](Z‐Wave-Device)
 
 ## User Interface Tab
-* Screenshot
+* [About The User Interface](User-Interface)
 
 ## Node Events
 * [NODE_ADDED](Event-NODE_ADDED)
