@@ -11,3 +11,5 @@
     "Index": 8
 }
 ```
+
+Note: All valid enums can also be retrieved using the Driver method of [Get Enums](./Driver-GetEnums)
