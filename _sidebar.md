@@ -70,7 +70,8 @@
     * Thermostat Setback
     * User Code
     * Wake Interval
-* Unmanaged (Z-Wave JS Value API)
+
+#### Managed (Z-Wave JS CC API)
   * About Unmanaged Mode
   * Supported Commands
     * Set Value
