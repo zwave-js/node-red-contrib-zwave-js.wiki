@@ -53,21 +53,21 @@
 * RF_STATUS
 
 ## Enums
-* RateType
-* ColorComponent
-* SetbackType
-* BinarySensorType
-* ThermostatMode
-* SetPointType
-* DoorLockMode
-* AlarmSensorType
-* BarrierState
-* SubsystemType
-* SubsystemState
-* UserIDStatus
-* KeypadMode
+* Rate Type
+* Color Component
+* Setback Type
+* Binary Sensor Type
+* Thermostat Mode
+* SetPoint Type
+* Door Lock Mode
+* Alarm Sensor Type
+* Barrier State
+* Subsystem Type
+* Subsystem State
+* User ID Status
+* Keypad Mode
 * Weekday
-* RFRegion
+* RF Region
 
 ## Controller Commands
 * Start Heal Network
