@@ -45,6 +45,7 @@
 ## Usage Modes
 * User Interface (Management)
 * Managed (Z-Wave JS CC API)
+  * About Managed Mode
   * Supported Command Classes
     * Alarm Sensor
     * Barrier Operator
@@ -70,10 +71,12 @@
     * User Code
     * Wake Interval
 * Unmanaged (Z-Wave JS Value API)
-  * Set Value
-  * Get Value
-  * Poll Value
-  * Get Defined Value IDs
-  * Get Value Metadata
+  * About Unmanaged Mode
+  * Supported Commands
+    * Set Value
+    * Get Value
+    * Poll Value
+    * Get Defined Value IDs
+    * Get Value Metadata
 
 
