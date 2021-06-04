@@ -1,7 +1,3 @@
-<script>
-alert('Hello')
-</script>
-
 This event is emitted when a Z-Wave Node has had its location set.
 
 `node` represents the ID of the affected node.  
