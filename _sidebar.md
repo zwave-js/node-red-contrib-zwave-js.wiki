@@ -24,6 +24,19 @@
 * Set Node Name
 * Set Node Location
 * Get Node Neighbors
+* Keep Node Awake
+* Get RF Region
+* Set RF Region
+* Toggle RF
+
+## Association Commands
+* Get Association Groups
+* Get All Association Groups
+* Get Associations
+* Get All Associations
+* Add Associations
+* Remove Associations
+* Remove Node From AllAssociations
 
 ## Usage Modes
 * User Interface (Management)
