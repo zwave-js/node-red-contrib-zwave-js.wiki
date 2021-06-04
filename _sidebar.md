@@ -14,7 +14,7 @@
 * Node Inclusion
 * Node Exclusion
 * Hard Reset
-* Proprietary Func
+* Proprietary Controller Functions
 * Interview Node
 * Get Nodes
 * Set Node Name
