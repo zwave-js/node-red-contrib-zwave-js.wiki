@@ -7,6 +7,8 @@
 * Z-Wave JS
 * Z-Wave Device
 
+## User Interface Tab
+
 ## Controller Commands
 * Network Healing
   * Start
@@ -78,7 +80,5 @@
     * Poll Value
     * Get Defined Value IDs
     * Get Value Metadata
-
-#### User Interface (Management)
 
 
