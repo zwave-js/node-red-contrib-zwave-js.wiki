@@ -9,6 +9,10 @@
 
 ## User Interface Tab
 
+## Controller Events
+* NODE_ADDED
+* NODE_REMOVED
+
 ## Controller Commands
 * Network Healing
 * Node Inclusion
