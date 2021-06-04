@@ -1,12 +1,12 @@
-### Installing
+## Installing
 * Node-Red (Standalone)
   * VIA command prompt
 * Node-Red (Home Assistant)
 * User Interface (Management)
 
-### Configuration
+## Configuration
 
-### Controller Commands
+## Controller Commands
 * Network Healing
   * Start
   * Stop
@@ -17,7 +17,7 @@
   * Start
   * Stop
 
-### Usage Modes
+## Usage Modes
 * Managed (Z-Wave JS CC API)
   * Alarm Sensor
   * Barrier Operator
