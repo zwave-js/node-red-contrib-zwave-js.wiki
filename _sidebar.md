@@ -4,8 +4,8 @@
 * [Node-Red (Home Assistant)](HA-Install)
 
 ## Node Types
-* Z-Wave JS
-* Z-Wave Device
+* [Z-Wave JS](Z--Wave-JS)
+* [Z-Wave Device](Z--Wave-Device)
 
 ## User Interface Tab
 
