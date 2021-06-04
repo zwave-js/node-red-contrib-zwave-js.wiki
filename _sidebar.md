@@ -7,7 +7,7 @@
 * Z-Wave JS
 * Z-Wave Device
 
-## [Controller Commands](wiki.controller.intro.md)
+## [Controller Commands](Controller Command)
 * Network Healing
   * Start
   * Stop
