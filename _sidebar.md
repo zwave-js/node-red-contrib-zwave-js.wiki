@@ -38,6 +38,10 @@
 * Remove Associations
 * Remove Node From AllAssociations
 
+## Driver Commands
+* Get Enums
+* Get Value DB
+
 ## Usage Modes
 * User Interface (Management)
 * Managed (Z-Wave JS CC API)
