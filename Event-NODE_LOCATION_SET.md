@@ -1,6 +1,6 @@
 This event is emitted when a Z-Wave Node has had its location set.
 
-`node` represents, the ID of the remove Node ID.
+`node` represents the ID of the affected node.  
 `object` is the location that was set
 
 ```javascript
