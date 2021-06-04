@@ -9,7 +9,7 @@
 
 ## User Interface Tab
 
-## Controller Events
+## Controller/Node/Driver Events
 * NODE_ADDED
 * NODE_REMOVED
 * NODE_NAME_SET
