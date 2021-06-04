@@ -69,6 +69,9 @@
 * [Weekday](Enum-Weekday)
 * [RF Region](Enum-RFRegion)
 
+## Object Structures
+* [Duration](Object-Duration)
+
 ## Controller Commands
 * Start Heal Network
 * Stop Heal Network
