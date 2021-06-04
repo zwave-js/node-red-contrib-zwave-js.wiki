@@ -2,7 +2,7 @@
 * Node-Red (Standalone)
   * VIA command prompt
 * Node-Red (Home Assistant)
-* User Interface (Z-Wave Management)
+* User Interface (Management)
 
 ### Usage Modes
 * Managed (Z-Wave JS CC API)
@@ -30,5 +30,10 @@
   * User Code
   * Wake Interval
 * Unmanaged (Z-Wave JS Value API)
+  * Set Value
+  * Get Value
+  * Poll Value
+  * Get Defined Value IDs
+  * Get Value Metadata
 
 
