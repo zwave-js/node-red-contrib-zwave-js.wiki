@@ -1,5 +1,6 @@
 Before you continue: 
-This is a self contained Z-Wave driver for Node Red, it will not work along side the Z-Wave add-on for Home Assistant.  
+This is a self contained Z-Wave driver for Node Red,  
+it will not work along side the Z-Wave add-on for Home Assistant.  
 If however, you use the Node Red add-on, and want Z-Wave to be managed from with-in Node Red, then continue below. 
 
   - Do not attempt to install this node, via the palette menu.
