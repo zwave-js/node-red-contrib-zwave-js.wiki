@@ -113,6 +113,7 @@
     * Basic
     * Battery
     * Binary Sensor
+    * [Binary Switch](CC-BinarySwitch)
     * Clock
     * Configuration
     * Color Switch
@@ -121,7 +122,7 @@
     * Lock
     * Indicator
     * Meter
-    * Multi Level Switch
+    * [Multi Level Switch](CC-MultiLevelSwitch)
     * Multi Level Sensor
     * Notification
     * Sound Switch
