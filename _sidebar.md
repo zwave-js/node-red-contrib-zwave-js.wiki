@@ -2,6 +2,7 @@
 * Node-Red (Standalone)
   * VIA command prompt
 * Node-Red (Home Assistant)
+* User Interface (Network Management)
 
 ### Usage Modes
 * Managed (Z-Wave JS CC API)
@@ -20,6 +21,14 @@
   * Meter
   * Multi Level Switch
   * Multi Level Sensor
+  * Notification
+  * Sound Switch
+  * Thermostat Mode
+  * Thermostat Set Point
+  * Thermostat Operating State
+  * Thermostat Setback
+  * User Code
+  * Wake Interval
 * Unmanaged (Z-Wave JS Value API)
 
 
