@@ -7,10 +7,15 @@
 ### Configuration
 
 ### Controller Commands
-* Start Heal Network
-* Stop Heal Network
-* Start Inclusion
-* Stop Inclusion
+* Network Healing
+  * Start
+  * Stop
+* Node Inclusion
+  * Start
+  * Stop
+* Node Exclusion
+  * Start
+  * Stop
 
 ### Usage Modes
 * Managed (Z-Wave JS CC API)
