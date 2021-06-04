@@ -23,20 +23,52 @@
 * NETWORK_HEAL_DONE
 * NETWORK_HEAL_STARTED
 * NETWORK_HEAL_STOPPED
+* CONTROLLER_RESET_COMPLETE
+* VALUE_UPDATED
+* VALUE_NOTIFICATION
+* NOTIFICATION
+* WAKE_UP
+* SLEEP
+* INTERVIEW_COMPLETE
+* INTERVIEW_FAILED
+* INTERVIEW_STARTED
+* NODE_LIST
+* VALUE_ID_LIST
+* GET_VALUE_RESPONSE
+* GET_VALUE_METADATA_RESPONSE
+* ENUM_LIST
+* ASSOCIATION_GROUPS
+* ALL_ASSOCIATION_GROUPS
+* ASSOCIATIONS
+* ALL_ASSOCIATIONS
+* ASSOCIATIONS_ADDED
+* ASSOCIATIONS_REMOVED
+* ALL_ASSOCIATIONS_REMOVED
+* VALUE_DB
+* NODE_NEIGHBORS
+* NODE_KEEP_AWAKE
+* CURRENT_RF_REGION
+* RF_REGION_SET
+* RF_STATUS
 
 ## Controller Commands
-* Network Healing
-* Node Inclusion
-* Node Exclusion
+* Start Heal Network
+* Stop Heal Network
+* Start Inclusion
+* Stop Inclusion
+* Start Exclusion
+* Stop Exclusion
 * Hard Reset
-* Proprietary Controller Functions
+* Proprietary Func
 * Interview Node
 * Get Nodes
 * Set Node Name
 * Set Node Location
 * Get Node Neighbors
 * Keep Node Awake
-* Z-Wave RF Control
+* Get RF Region
+* Set RF Region
+* Toggle RF
 
 ## Association Commands
 * Get Association Groups
