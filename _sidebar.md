@@ -2,7 +2,7 @@
 * Node-Red (Standalone)
   * VIA command prompt
 * Node-Red (Home Assistant)
-* User Interface (Network Management)
+* User Interface (Z-Wave Management)
 
 ### Usage Modes
 * Managed (Z-Wave JS CC API)
