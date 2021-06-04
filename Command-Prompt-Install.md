@@ -1,4 +1,3 @@
-## Node Red Command Prompt Install.
 Installing into Node Red, via a command prompt is fairly straightforward.
 
 1. CD into the `.node-red` directory (this is usually `%home%/.node-red`)
