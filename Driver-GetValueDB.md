@@ -1,5 +1,5 @@
 This retrieves the value cache, that the driver uses for persistence, and is restored when the driver starts up.  
-The cache, in 99.9999% of cases will be up-to date, as an when your devices send updates.  
+The cache, in 99.9999% of cases will be up-to date, as and when your devices send updates.  
 
 This can be used, to restore the state of your environment, say, after a power outage.
 
