@@ -8,8 +8,6 @@
 * Z-Wave Device
 
 ## Controller Commands
-
-## Controller Commands
 * Network Healing
   * Start
   * Stop
@@ -19,6 +17,13 @@
 * Node Exclusion
   * Start
   * Stop
+* Hard Reset
+* Proprietary Func
+* Interview Node
+* Get Nodes
+* Set Node Name
+* Set Node Location
+* Get Node Neighbors
 
 ## Usage Modes
 * User Interface (Management)
