@@ -1,5 +1,5 @@
 ## Installing
-* [Node-Red (Standalone)](Standard Install)
+* [Node-Red (Standalone)](Standard_Install)
   * [VIA command prompt](CommandPromptInstall)
 * [Node-Red (Home Assistant)](HAInstall)
 
