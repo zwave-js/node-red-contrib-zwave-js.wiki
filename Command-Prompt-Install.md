@@ -9,7 +9,7 @@ Installing into Node Red, via a command prompt is fairly straightforward.
 You will need to restart node-red, for the nodes to be picked up.
 
 If the `.node-red` directory, resides in the home folder for root (`/root`)
-you will need to sudo the npm command  
+you will need to sudo the npm command:  
 `sudo npm install node-red-contrib-zwave-js`
 
 Evan if you have entered into a sudo context via `sudu su`  
