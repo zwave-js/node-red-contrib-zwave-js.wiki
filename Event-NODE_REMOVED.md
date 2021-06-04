@@ -1,4 +1,5 @@
 This event is emitted when a Z-Wave Node has been removed from your network.  
+
 `node` represents, the ID of the remove Node ID.
 
 ```javascript
