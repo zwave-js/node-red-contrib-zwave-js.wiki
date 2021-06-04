@@ -98,8 +98,8 @@
 * Remove Node From AllAssociations
 
 ## Driver Commands
-* Get Enums
-* Get Value DB
+* [Get Enums](Driver-GetEnums)
+* [Get Value DB](Driver-GetValueDB)
 
 ## Usage Modes
 #### Managed (Z-Wave JS CC API)
