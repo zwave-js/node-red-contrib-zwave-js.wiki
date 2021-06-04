@@ -5,3 +5,5 @@
     "Produced": 2
 }
 ```
+
+Note: All valid enums can also be received using the Driver method of [Get Enums](.)
