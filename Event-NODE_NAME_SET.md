@@ -1,5 +1,5 @@
 This event is emitted when a Z-Wave Node has been named.  
-`node` represents, the ID of the remove Node ID.
+`node` represents, the ID of the remove Node ID.  
 `object` is the name that was set.
 
 ```javascript
