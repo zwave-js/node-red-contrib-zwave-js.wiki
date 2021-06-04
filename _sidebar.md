@@ -11,14 +11,8 @@
 
 ## Controller Commands
 * Network Healing
-  * Start
-  * Stop
 * Node Inclusion
-  * Start
-  * Stop
 * Node Exclusion
-  * Start
-  * Stop
 * Hard Reset
 * Proprietary Func
 * Interview Node
@@ -27,9 +21,7 @@
 * Set Node Location
 * Get Node Neighbors
 * Keep Node Awake
-* Get RF Region
-* Set RF Region
-* Toggle RF
+* Z-Wave RF Control
 
 ## Association Commands
 * Get Association Groups
