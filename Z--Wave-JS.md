@@ -2,3 +2,6 @@ This is the main Node, with it, you can send commands to your Z-Wave devices, an
 It's also used to perform network maintenance using any of the Controller or Association Based Commands.  
 
 This node also serves as the configuration for you Z-Wave stick, simply double click the node, to view its configuration.
+
+![Z-Wave JS](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/ControllerNode.PNG)
+
