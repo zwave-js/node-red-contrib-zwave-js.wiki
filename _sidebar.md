@@ -45,29 +45,30 @@
 ## Usage Modes
 * User Interface (Management)
 * Managed (Z-Wave JS CC API)
-  * Alarm Sensor
-  * Barrier Operator
-  * Basic
-  * Battery
-  * Binary Sensor
-  * Clock
-  * Configuration
-  * Color Switch
-  * Door Lock
-  * Entry Control
-  * Lock
-  * Indicator
-  * Meter
-  * Multi Level Switch
-  * Multi Level Sensor
-  * Notification
-  * Sound Switch
-  * Thermostat Mode
-  * Thermostat Set Point
-  * Thermostat Operating State
-  * Thermostat Setback
-  * User Code
-  * Wake Interval
+  * Supported Command Classes
+    * Alarm Sensor
+    * Barrier Operator
+    * Basic
+    * Battery
+    * Binary Sensor
+    * Clock
+    * Configuration
+    * Color Switch
+    * Door Lock
+    * Entry Control
+    * Lock
+    * Indicator
+    * Meter
+    * Multi Level Switch
+    * Multi Level Sensor
+    * Notification
+    * Sound Switch
+    * Thermostat Mode
+    * Thermostat Set Point
+    * Thermostat Operating State
+    * Thermostat Setback
+    * User Code
+    * Wake Interval
 * Unmanaged (Z-Wave JS Value API)
   * Set Value
   * Get Value
