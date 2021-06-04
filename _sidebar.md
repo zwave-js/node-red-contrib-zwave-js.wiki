@@ -51,6 +51,23 @@
 * RF_REGION_SET
 * RF_STATUS
 
+## Enums
+* RateType
+* ColorComponent
+* SetbackType
+* BinarySensorType
+* ThermostatMode
+* SetPointType
+* DoorLockMode
+* AlarmSensorType
+* BarrierState
+* SubsystemType
+* SubsystemState
+* UserIDStatus
+* KeypadMode
+* Weekday
+* RFRegion
+
 ## Controller Commands
 * Start Heal Network
 * Stop Heal Network
