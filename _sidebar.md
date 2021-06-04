@@ -2,9 +2,12 @@
 * Node-Red (Standalone)
   * VIA command prompt
 * Node-Red (Home Assistant)
-* User Interface (Management)
 
-## Configuration
+## Node Types
+* Z-Wave JS
+* Z-Wave Device
+
+## Controller Commands
 
 ## Controller Commands
 * Network Healing
@@ -18,6 +21,7 @@
   * Stop
 
 ## Usage Modes
+* User Interface (Management)
 * Managed (Z-Wave JS CC API)
   * Alarm Sensor
   * Barrier Operator
