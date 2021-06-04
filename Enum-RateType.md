@@ -6,4 +6,4 @@
 }
 ```
 
-Note: All valid enums can also be received using the Driver method of [Get Enums](.)
+Note: All valid enums can also be received using the Driver method of [Get Enums](./Driver-GetEnums)
