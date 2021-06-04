@@ -1,5 +1,5 @@
 This event is emitted when a new Z-Wave Node has been added to your network.  
-`node` represents, the ID of the added node.
+`node` represents the ID of the added node.
 
 ```javascript
 {
