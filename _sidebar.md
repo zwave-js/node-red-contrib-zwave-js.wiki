@@ -6,7 +6,7 @@
 
 ### Configuration
 
-### Controller Command
+### Controller Commands
 * Start Heal Network
 * Stop Heal Network
 * Start Inclusion
