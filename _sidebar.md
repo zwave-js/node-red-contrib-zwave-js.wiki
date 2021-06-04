@@ -43,6 +43,7 @@
 * Get Value DB
 
 ## Usage Modes
+### Managed (Z-Wave JS CC API)
 * User Interface (Management)
 * Managed (Z-Wave JS CC API)
   * About Managed Mode
