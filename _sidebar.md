@@ -106,7 +106,7 @@
 
 ## Usage Modes
 #### Managed (Z-Wave JS CC API)
-  * About Managed Mode
+  * [About Managed Mode](Managed-Mode)
   * Supported Command Classes
     * Alarm Sensor
     * Barrier Operator
@@ -134,7 +134,7 @@
     * Wake Interval
 
 #### Unmanaged (Z-Wave JS Value API)
-  * About Unmanaged Mode
+  * [About Unmanaged Mode](Unmanaged-Mode)
   * Supported Commands
     * Set Value
     * Get Value
