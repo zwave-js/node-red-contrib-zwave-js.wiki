@@ -4,6 +4,14 @@
 * Node-Red (Home Assistant)
 * User Interface (Management)
 
+### Configuration
+
+### Controller Command
+* Start Heal Network
+* Stop Heal Network
+* Start Inclusion
+* Stop Inclusion
+
 ### Usage Modes
 * Managed (Z-Wave JS CC API)
   * Alarm Sensor
