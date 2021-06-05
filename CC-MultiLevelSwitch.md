@@ -7,7 +7,7 @@ let Message = {
     payload: {
         node: 12,
         endpoint: 2,
-        class: "MulitLevelSwitch",
+        class: "MultiLevelSwitch",
         operation: "Set",
         params: [20]
     }
@@ -22,7 +22,7 @@ let Message = {
     payload: {
         node: 12,
         endpoint: 2,
-        class: "MulitLevelSwitch",
+        class: "MultiLevelSwitch",
         operation: "Get"
     }
 }
