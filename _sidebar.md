@@ -71,6 +71,7 @@
 
 ## Object Structures
 * [Duration](Object-Duration)
+* [forceUpdate](Object-forceUpdate)
 
 ## Controller Commands
 * Start Heal Network
