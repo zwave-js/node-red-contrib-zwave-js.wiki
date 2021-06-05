@@ -1,4 +1,6 @@
 ## Set
+The set command allows providing a [Duration](Object-Duration) as the 2nd parameter.  
+
 ```javascript
 let Message = {
     payload: {
