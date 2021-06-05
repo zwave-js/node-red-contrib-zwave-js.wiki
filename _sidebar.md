@@ -109,7 +109,7 @@
 #### Managed (Z-Wave JS CC API)
   * [About Managed Mode](Managed-Mode)
   * Supported Command Classes
-    * Alarm Sensor
+    * [Alarm Sensor](CC-AlarmSensor)
     * Barrier Operator
     * Basic
     * Battery
