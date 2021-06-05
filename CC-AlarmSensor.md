@@ -1,5 +1,5 @@
 ## Get
-See enum [Alarm Sensor Type](Enum-AlarmSensorType) for possible values.  
+See enum [Alarm Sensor Type](Enum-AlarmSensorType) for possible parameter values.  
 `endpoint` is optional, and will default to 0, if not provided.
 ```javascript
 let Message = {
