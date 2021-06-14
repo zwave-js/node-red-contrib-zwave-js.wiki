@@ -10,7 +10,6 @@ If however, you use the Node Red add-on, and want Z-Wave to be managed from with
 ```yaml
 system_packages:
   - make
-  - python3
   - g++
   - gcc
   - linux-headers
