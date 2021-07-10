@@ -89,6 +89,10 @@
 * getNodeStatistics
 * getControllerStatistics
 
+## [CC API](CC-API)
+* [Examples](CC-API#Examples)
+* [Forcing Updates](CC-API#Forcing-Updates)
+
 ## [Value API](Value-API)
 * [getDefinedValueIDs](Value-API#getDefinedValueIDs)
 * [getValueMetadata](Value-API#getValueMetadata)
@@ -96,8 +100,5 @@
 * [getValue](Value-API#getValue)
 * [pollValue](Value-API#pollValue)
 
-## [CC API](CC-API)
-* [Examples](CC-API#Examples)
-* [Forcing Update](CC-API#Forcing-Updates)
 
 
