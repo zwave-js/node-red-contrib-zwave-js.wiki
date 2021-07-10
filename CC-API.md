@@ -4,7 +4,7 @@ The Z-Wave JS CC API, is a no fuss, to the point and easy to use API.
  - Provide any `params` the `method` needs.
  - Move on
 
-# Examples
+## Examples
 Turn on a binary switch
 ```javascript
 let Message = {
