@@ -86,8 +86,9 @@
 
 ## [Driver API](Driver-API)
 * [getValueDB](Driver-API#getValueDB)
-* [getNodeStatistics](Driver-API#getNodeStatistics)
 * [getControllerStatistics](Driver-API#getControllerStatistics)
+* [getNodeStatistics](Driver-API#getNodeStatistics)
+
 
 ## [CC API](CC-API)
 * [Examples](CC-API#Examples)
