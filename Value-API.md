@@ -4,7 +4,7 @@ You can however, still use it via a message only protocol.
 It's a little more involved, and is generally not as straight forward to use.
 One benefit however, is that it confirms that Values are actually updated.
 
-# getDefinedValueIDs
+## getDefinedValueIDs
 ```javascript
 let Message = {
     payload: {
@@ -15,7 +15,7 @@ let Message = {
 }
 return Message
 ```
-# getValueMetadata
+## getValueMetadata
 ```javascript
 let Message = {
     payload: {
@@ -27,7 +27,7 @@ let Message = {
 }
 return Message
 ```
-# setValue
+## setValue
 ```javascript
 let Message = {
     payload: {
@@ -39,7 +39,7 @@ let Message = {
 }
 return Message
 ```
-# getValue
+## getValue
 ```javascript
 let Message = {
     payload: {
@@ -51,7 +51,7 @@ let Message = {
 }
 return Message
 ```
-# pollValue
+## pollValue
 ```javascript
 let Message = {
     payload: {
