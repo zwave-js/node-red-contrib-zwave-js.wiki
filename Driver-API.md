@@ -29,7 +29,7 @@ let Message = {
     payload: {
         mode: "DriverAPI",
         method: "getNodeStatistics",
-        params: [...<NodeID>s] /* Optional */
+        params: [...<NodeIDs>] /* Optional */
     }
 }
 return Message
