@@ -17,7 +17,7 @@ let Message = {
 }
 return Message
 ```
-You can also specify an endpoint. i.e. for those devices that may have multiple outlets let say.
+You can also specify an `endpoint`. i.e. for those devices that may have multiple outlets let say.
 ```javascript
 let Message = {
     payload: {
