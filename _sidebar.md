@@ -97,6 +97,7 @@
 * [pollValue](Value-API#pollValue)
 
 ## [CC API](CC-API)
-
+* [Examples](CC-API#Examples)
+* [Forcing Update](CC-API#Forcing-Updates)
 
 
