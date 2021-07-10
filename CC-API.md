@@ -53,7 +53,7 @@ let Message = {
         node: 2,
         cc: "Binary Switch",
         method: "set",
-        forceUpdate:{
+        forceUpdate: {
           property: "currentValue"
         },
         params: [false]
