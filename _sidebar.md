@@ -94,7 +94,7 @@
 * getValue
 * pollValue
 * getValueMetadata
-* getDefinedValueIDs
+* [getDefinedValueIDs](Value-API#getDefinedValueIDs)
 
 ## [CC API](CC-API)
 
