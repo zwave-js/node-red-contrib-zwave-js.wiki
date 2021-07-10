@@ -45,6 +45,7 @@ let Message = {
 }
 return Message
 ```
+## Forcing Updates
 The CC API is a set and forget type of request, therefore, this API does not verify that the value was set.  
 In normal circumstances, the device being changed, will send an unsolicited value update.
 
