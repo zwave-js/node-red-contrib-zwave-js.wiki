@@ -9,6 +9,7 @@ Turn on a binary switch
 ```javascript
 let Message = {
     payload: {
+        mode: "CCAPI",
         node: 2,
         cc: "Binary Switch",
         method: "set",
@@ -21,6 +22,7 @@ You can also specify an `endpoint`. i.e. for those devices that may have multipl
 ```javascript
 let Message = {
     payload: {
+        mode: "CCAPI",
         node: 2,
         cc: "Binary Switch",
         endpoint: 2,
@@ -34,6 +36,7 @@ Or specify a duration, for the CC's that support a duration of time.
 ```javascript
 let Message = {
     payload: {
+        mode: "CCAPI",
         node: 2,
         cc: "Multilevel Switch",
         method: "set",
@@ -50,6 +53,7 @@ In those situations, you can poll for the value after setting it (which should r
 ```javascript
 let Message = {
     payload: {
+        mode: "CCAPI",
         node: 2,
         cc: "Binary Switch",
         method: "set",
