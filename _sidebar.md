@@ -55,7 +55,7 @@
 ## Object Structures
 * [forceUpdate](Object-forceUpdate)
 
-## Controller API
+## [Controller API](API-Controller)
 * beginFirmwareUpdate
 * abortFirmwareUpdate
 * getRFRegion
@@ -78,7 +78,7 @@
 * stopExclusion
 * proprietaryFunction
 
-## Associations API
+## [Associations API](API-Associations)
 * getAssociationGroups
 * getAllAssociationGroups
 * getAssociations
@@ -87,19 +87,19 @@
 * removeAssociations
 * removeNodeFromAllAssociations
 
-## Driver API
+## [Driver API](API-Driver)
 * getValueDB
 * getNodeStatistics
 * getControllerStatistics
 
-## Value API
+## [Value API](API-Value)
 * setValue
 * getValue
 * pollValue
 * getValueMetadata
 * getDefinedValueIDs
 
-## CC API
+## [CC API](API-CC)
 
 
 
