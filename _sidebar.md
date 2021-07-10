@@ -85,9 +85,9 @@
 * removeNodeFromAllAssociations
 
 ## [Driver API](Driver-API)
-* getValueDB
-* getNodeStatistics
-* getControllerStatistics
+* [getValueDB](Driver-API#getValueDB)
+* [getNodeStatistics](Driver-API#getNodeStatistics)
+* [getControllerStatistics](Driver-API#getControllerStatistics)
 
 ## [CC API](CC-API)
 * [Examples](CC-API#Examples)
