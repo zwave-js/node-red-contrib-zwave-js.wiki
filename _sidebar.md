@@ -52,45 +52,31 @@
 * RF_REGION_SET
 * RF_STATUS
 
-## Enums
-* [Rate Type](Enum-RateType)
-* [Color Component](Enum-ColorComponent)
-* [Setback Type](Enum-SetbackType)
-* [Binary Sensor Type](Enum-BinarySensorType)
-* [Thermostat Mode](Enum-ThermostatMode)
-* [SetPoint Type](Enum-SetPointType)
-* [Door Lock Mode](Enum-DoorLockMode)
-* [Alarm Sensor Type](Enum-AlarmSensorType)
-* [Barrier State](Enum-BarrierState)
-* [Subsystem Type](Enum-SubsystemType)
-* [Subsystem State](Enum-SubsystemState)
-* [User ID Status](Enum-UserIDStatus)
-* [Keypad Mode](Enum-KeypadMode)
-* [Weekday](Enum-Weekday)
-* [RF Region](Enum-RFRegion)
-
 ## Object Structures
-* [Duration](Object-Duration)
 * [forceUpdate](Object-forceUpdate)
 
-## Controller Commands
-* Start Heal Network
-* Stop Heal Network
-* Start Inclusion
-* Stop Inclusion
-* Start Exclusion
-* Stop Exclusion
-* Hard Reset
-* Proprietary Func
-* Interview Node
-* Get Nodes
-* Set Node Name
-* Set Node Location
-* Get Node Neighbors
-* Keep Node Awake
-* Get RF Region
-* Set RF Region
-* Toggle RF
+## Controller API Methods
+* beginFirmwareUpdate
+* abortFirmwareUpdate
+* getRFRegion
+* setRFRegion
+* toggleRF
+* getNodes
+* keepNodeAwake
+* getNodeNeighbors
+* setNodeName
+* setNodeLocation
+* refreshInfo
+* hardReset
+* beginHealingNetwork
+* stopHealingNetwork
+* removeFailedNode
+* replaceFailedNode
+* beginInclusion
+* stopInclusion
+* beginExclusion
+* stopExclusion
+* proprietaryFunction
 
 ## Association Commands
 * Get Association Groups
