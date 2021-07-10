@@ -11,3 +11,26 @@ let Message = {
 }
 return Message
 ```
+
+## getControllerStatistics
+```javascript
+let Message = {
+    payload: {
+        mode: "DriverAPI",
+        method: "getControllerStatistics",
+    }
+}
+return Message
+```
+
+## getNodeStatistics
+```javascript
+let Message = {
+    payload: {
+        mode: "DriverAPI",
+        method: "getNodeStatistics",
+        params: [...<NodeID>s] /* Optional */
+    }
+}
+return Message
+```
