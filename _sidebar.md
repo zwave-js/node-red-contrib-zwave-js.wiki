@@ -90,11 +90,11 @@
 * getControllerStatistics
 
 ## [Value API](Value-API)
-* setValue
-* getValue
-* pollValue
-* getValueMetadata
 * [getDefinedValueIDs](Value-API#getDefinedValueIDs)
+* [getValueMetadata](Value-API#getValueMetadata)
+* [setValue](Value-API#setValue)
+* [getValue](Value-API#getValue)
+* [pollValue](Value-API#pollValue)
 
 ## [CC API](CC-API)
 
