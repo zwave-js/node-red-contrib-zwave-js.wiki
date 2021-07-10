@@ -4,6 +4,10 @@ You can however, still use it via a message only protocol.
 It's a little more involved, and is generally not as straight forward to use.
 One benefit however, is that it confirms that Values are actually updated.
 
+Important Note:
+Values received from this API, is from a cache, and directly form the device.
+of course the cache itself, is updated as and when Z-Wave device send updates.
+
 ## getDefinedValueIDs
 ```javascript
 let Message = {
