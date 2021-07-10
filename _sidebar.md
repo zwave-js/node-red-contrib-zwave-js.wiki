@@ -55,7 +55,7 @@
 ## Object Structures
 * [forceUpdate](Object-forceUpdate)
 
-## Controller API Methods
+## Controller API (mode:'ControllerAPI')
 * beginFirmwareUpdate
 * abortFirmwareUpdate
 * getRFRegion
@@ -78,55 +78,19 @@
 * stopExclusion
 * proprietaryFunction
 
-## Association Commands
-* Get Association Groups
-* Get All Association Groups
-* Get Associations
-* Get All Associations
-* Add Associations
-* Remove Associations
-* Remove Node From AllAssociations
+## Associations API (mode:'AssociationsAPI')
+* getAssociationGroups
+* getAllAssociationGroups
+* getAssociations
+* getAllAssociations
+* addAssociations
+* removeAssociations
+* removeNodeFromAllAssociations
 
-## Driver Commands
-* [Get Enums](Driver-GetEnums)
-* [Get Value DB](Driver-GetValueDB)
+## Driver API (mode:'DriverAPI')
+* getValueDB
+* getNodeStatistics
+* getControllerStatistics
 
-## Usage Modes
-#### Managed (Z-Wave JS CC API)
-  * [About Managed Mode](Managed-Mode)
-  * Supported Command Classes
-    * [Alarm Sensor](CC-AlarmSensor)
-    * Barrier Operator
-    * Basic
-    * Battery
-    * Binary Sensor
-    * [Binary Switch](CC-BinarySwitch)
-    * Clock
-    * Configuration
-    * Color Switch
-    * Door Lock
-    * Entry Control
-    * Lock
-    * Indicator
-    * Meter
-    * [Multi Level Switch](CC-MultiLevelSwitch)
-    * Multi Level Sensor
-    * Notification
-    * Sound Switch
-    * Thermostat Mode
-    * Thermostat Set Point
-    * Thermostat Operating State
-    * Thermostat Setback
-    * User Code
-    * Wake Interval
-
-#### Unmanaged (Z-Wave JS Value API)
-  * [About Unmanaged Mode](Unmanaged-Mode)
-  * Supported Commands
-    * Set Value
-    * Get Value
-    * Poll Value
-    * Get Defined Value IDs
-    * Get Value Metadata
 
 
