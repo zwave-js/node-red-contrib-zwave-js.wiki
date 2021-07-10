@@ -52,9 +52,6 @@
 * RF_REGION_SET
 * RF_STATUS
 
-## Object Structures
-* [forceUpdate](Object-forceUpdate)
-
 ## [Controller API](Controller-API)
 * beginFirmwareUpdate
 * abortFirmwareUpdate
