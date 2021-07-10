@@ -42,3 +42,22 @@ let Message = {
 }
 return Message
 ```
+The CC API is a set and forget type of request, therefore, this API does not verify that the value was set.  
+In normal circumstances, the device being changed, will send an unsolicited value update.
+
+Some devices however, do not do this.
+In those situations, you can poll for the value after setting it (which should return the recently updated value)
+```javascript
+let Message = {
+    payload: {
+        node: 2,
+        cc: "Binary Switch",
+        method: "set",
+        forceUpdate:{
+          property: "currentValue"
+        },
+        params: [false]
+    }
+}
+return Message
+```
