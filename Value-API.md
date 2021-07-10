@@ -15,3 +15,16 @@ let Message = {
 }
 return Message
 ```
+
+# getValueMetadata
+```javascript
+let Message = {
+    payload: {
+        mode: "ValueAPI",
+        node: 2,
+        method: "getValueMetadata",
+        params: [<ValueID>]
+    }
+}
+return Message
+```
