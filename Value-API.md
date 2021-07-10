@@ -15,7 +15,6 @@ let Message = {
 }
 return Message
 ```
-
 # getValueMetadata
 ```javascript
 let Message = {
@@ -23,6 +22,42 @@ let Message = {
         mode: "ValueAPI",
         node: 2,
         method: "getValueMetadata",
+        params: [<ValueID>]
+    }
+}
+return Message
+```
+# setValue
+```javascript
+let Message = {
+    payload: {
+        mode: "ValueAPI",
+        node: 2,
+        method: "setValue",
+        params: [<ValueID>,<Value>]
+    }
+}
+return Message
+```
+# getValue
+```javascript
+let Message = {
+    payload: {
+        mode: "ValueAPI",
+        node: 2,
+        method: "setValue",
+        params: [<ValueID>]
+    }
+}
+return Message
+```
+# pollValue
+```javascript
+let Message = {
+    payload: {
+        mode: "ValueAPI",
+        node: 2,
+        method: "pollValue",
         params: [<ValueID>]
     }
 }
