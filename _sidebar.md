@@ -98,6 +98,7 @@
 * [getDefinedValueIDs](Value-API#getDefinedValueIDs)
 * [getValueMetadata](Value-API#getValueMetadata)
 * [setValue](Value-API#setValue)
+  * [With Options](Value-API#setvalue-with-options)
 * [getValue](Value-API#getValue)
 * [pollValue](Value-API#pollValue)
 
