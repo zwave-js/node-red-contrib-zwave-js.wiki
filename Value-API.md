@@ -43,13 +43,29 @@ let Message = {
 }
 return Message
 ```
+## setValue (With options)
+```javascript
+let Options = {
+    transitionDuration:"1m10s",
+    volume: 30
+}
+let Message = {
+    payload: {
+        mode: "ValueAPI",
+        node: 2,
+        method: "setValue",
+        params: [<ValueID>,<Value>,Options]
+    }
+}
+return Message
+```
 ## getValue
 ```javascript
 let Message = {
     payload: {
         mode: "ValueAPI",
         node: 2,
-        method: "setValue",
+        method: "getValue",
         params: [<ValueID>]
     }
 }
