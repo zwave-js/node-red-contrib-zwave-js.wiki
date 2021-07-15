@@ -46,8 +46,8 @@ return Message
 ## setValue (With options)
 ```javascript
 let Options = {
-    transitionDuration:"1m10s",
-    volume: 30
+    transitionDuration:"1m10s", // i.e for Multilevel Switch
+    volume: 30 // i.e for Sound Switch
 }
 let Message = {
     payload: {
