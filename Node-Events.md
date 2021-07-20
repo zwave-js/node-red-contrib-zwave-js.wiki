@@ -20,6 +20,8 @@ Listing all object types, might make for some unpleasant reading, it is best to 
 
 See the event table below, for all possible events:
 
+## Event Table
+
 | event            | node     | object    |
 |------------------|----------|-----------|
 |NODE_ADDED        |&#10004;  |           |
