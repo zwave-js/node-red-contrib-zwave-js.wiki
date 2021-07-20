@@ -15,3 +15,6 @@ The event payload will have the following shape.
 
 The contents of `object` differs between the type of event, an object may not even be provided, if no data is to be utilized.  
 The same can be said for `node`, if the event is not node specific, then ti will not be provided.
+
+See the event table below, for all possible events:
+
