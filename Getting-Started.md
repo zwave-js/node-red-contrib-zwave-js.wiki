@@ -25,7 +25,9 @@ If you are a tinkerer, you may already have the below.
 
 ## Installing
 Installing the node, is no different to installing other node-red modules.  
-The install process might take a minute or 2, as it will build some native NodeJS Modules (the serialports package)
+The install process might take a minute or 2, as it will build some native NodeJS Modules (the serialports package).  
+
+If you prefer, see below for other install methods
 
 ## Installing from command line
 Navigate to the `.node-red` directory and run the normal npm routines.
