@@ -1,4 +1,4 @@
-All events in your z-wave network, will be injected into your flow via the the **Z-Wave Controller** node and the **Z-Wave Device** node, if you have set that up.  
+All events in your z-wave network, will be injected into your flow via the **Z-Wave Controller** node and the **Z-Wave Device** node, if you have set that up, and th event is for the species node(s)  
 
 The event payload will have the following shape.  
 
