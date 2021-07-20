@@ -30,10 +30,10 @@ See the event table below, for all possible events:
 | NODE_LOCATION_SET           | &#10003;   |           | Node location was set             |
 | INCLUSION_STARTED           |            | &#10003;  | Include Mode Started              |
 | INCLUSION_STOPPED           |            |           | Include Mode Stopped              |
-| INCLUSION_FAILED            |            |           | Include Failed                    |
+| INCLUSION_FAILED            |            | &#10003;  | Include Failed                    |
 | EXCLUSION_STARTED           |            |           | Exclude Mode Started              |
 | EXCLUSION_STOPPED           |            |           | Exclude Mode Stopped              |
-| EXCLUSION_FAILED            |            |           | Exclude Failed                    |
+| EXCLUSION_FAILED            |            | &#10003;  | Exclude Failed                    |
 | NETWORK_HEAL_DONE           |            | &#10003;  | Done Healing Network              |
 | NETWORK_HEAL_STARTED        |            |           | Started Healing Network           |
 | NETWORK_HEAL_STOPPED        |            |           | Stopped Healing Network           |
