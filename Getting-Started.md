@@ -7,7 +7,6 @@ Please ensure your system matches or exceeds the below.
  - Node Red Version >= 1.3.3
 
 Host Specific.  
-If you are a tinkerer, you may already have the below.
 
  - Unix
    - Python v3.6, v3.7, v3.8, or v3.9
