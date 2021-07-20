@@ -5,10 +5,13 @@ The event payload will have the following shape.
 ```javascript
 {
   payload: {
-    node: <Node ID>,
-    event: <EVENT NAME>,
-    object: any
+    node: 10,
+    event: "SOME_EVENT",
+    object: {},
     timestamp: "23-12-2020T12:23:23+000",
   }
 }
 ```
+
+The contents of `object` differs between the type of event, an object may not even be provided, if no data is to be utilized.  
+The same can be said for `node`, if the event is not node specific, then ti will not be provided.
