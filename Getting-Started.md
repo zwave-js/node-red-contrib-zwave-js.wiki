@@ -34,3 +34,6 @@ Navigate to the `.node-red` directory and run the normal npm routines.
  - `cd /home/pi/.node-red`
  - `npm install node-red-contrib-zwave-js@latest`
  - Restart node-red
+
+## Home Assistant Users
+Note! This module is not designed for (and will not work) with the Z-Wave JS driver in Home Assistant
