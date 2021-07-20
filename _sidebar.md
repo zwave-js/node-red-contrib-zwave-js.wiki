@@ -10,7 +10,7 @@
 ## User Interface Tab
 * [About The User Interface](User-Interface)
 
-## Node Events
+## [Node Events](Node-Events)
 * [NODE_ADDED](Event-NODE_ADDED)
 * [NODE_REMOVED](Event-NODE_REMOVED)
 * [NODE_NAME_SET](Event-NODE_NAME_SET)
