@@ -18,3 +18,9 @@ The same can be said for `node`, if the event is not node specific, then ti will
 
 See the event table below, for all possible events:
 
+| event           | node     | object    |
+|-----------------|----------|-----------|
+|NODE_ADDED       |&#10004;  |           |
+|NODE_REMOVED     |&#10004;  |           |
+|NODE_NAME_SET    |&#10004;  |&#10004;   |
+|NODE_LOCATION_SET|&#10004;  |&#10004;   |
