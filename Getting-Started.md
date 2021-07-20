@@ -6,7 +6,7 @@ Please ensure your system matches or exceeds the below.
  - Node JS Version >= v12.22.2
  - Node Red Version >= 1.3.3
 
-Host Specific. 
+Host Specific.  
 If you are a tinkerer, you may already have the below.
 
  - Unix
