@@ -14,7 +14,9 @@ The event payload will have the following shape.
 ```
 
 The contents of `object` differs between the type of event, an object may not even be provided, if no data is to be utilized.  
-The same can be said for `node`, if the event is not node specific, then ti will not be provided.
+The same can be said for `node`, if the event is not node specific, then it will not be provided.
+
+Listing all object types, might make for some unpleasant, it is best to attach a debug node, to see the event body, if one is present.
 
 See the event table below, for all possible events:
 
@@ -24,3 +26,7 @@ See the event table below, for all possible events:
 |NODE_REMOVED     |&#10004;  |           |
 |NODE_NAME_SET    |&#10004;  |&#10004;   |
 |NODE_LOCATION_SET|&#10004;  |&#10004;   |
+|INCLUSION_STARTED|          |&#10004;   |
+|INCLUSION_STOPPED|          |           |
+|EXCLUSION_STARTED|          |           |
+|EXCLUSION_STOPPED|          |           |
