@@ -21,3 +21,13 @@ Host Specific
    - Python v3.6, v3.7, v3.8, or v3.9
    - Visual C++ Build Environment/tools (Visual Studio Community will do the trick)
    - Set NPM Visual Studio version `npm config set msvs_version 20##`
+
+## Installing
+Installing the node, is no different to installing other node-red modules.  
+The install process might take a minute or 2, as it will build some native NodeJS Modules (the serialports package)
+
+## Installing from command line
+Navigate to the `.node-red` directory and run the normal npm routines.
+ - `cd /home/pi/.node-red`
+ - npm `install node-red-contrib-zwave-js@latest`
+ - Restart node-red
