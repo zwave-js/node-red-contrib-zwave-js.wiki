@@ -22,15 +22,49 @@ See the event table below, for all possible events:
 
 ## Event Table
 
-| event            | node     | object    |
-|------------------|----------|-----------|
-|NODE_ADDED        |&#10004;  |           |
-|NODE_REMOVED      |&#10004;  |           |
-|NODE_NAME_SET     |&#10004;  |&#10004;   |
-|NODE_LOCATION_SET |&#10004;  |&#10004;   |
-|INCLUSION_STARTED |          |&#10004;   |
-|INCLUSION_STOPPED |          |           |
-|INCLUSION_FAILED  |          |&#10004;   |
-|EXCLUSION_STARTED |          |           |
-|EXCLUSION_STOPPED |          |           |
-|EXCLUSION_FAILED  |          |&#10004;   |
+| event                       | node       | object    | Meaning                           |
+| --------------------------- | ---------- | --------- | --------------------------------- |  
+| NODE_ADDED                  | &#10003;   |           | A Node Was Added                  |
+| NODE_REMOVED                | &#10003;   |           | A Node Was Removed                |
+| NODE_NAME_SET               | &#10003;   |           | Node name was set                 |
+| NODE_LOCATION_SET           | &#10003;   |           | Node location was set             |
+| INCLUSION_STARTED           |            | &#10003;  | Include Mode Started              |
+| INCLUSION_STOPPED           |            |           | Include Mode Stopped              |
+| INCLUSION_FAILED            |            |           | Include Failed                    |
+| EXCLUSION_STARTED           |            |           | Exclude Mode Started              |
+| EXCLUSION_STOPPED           |            |           | Exclude Mode Stopped              |
+| EXCLUSION_FAILED            |            |           | Exclude Failed                    |
+| NETWORK_HEAL_DONE           |            | &#10003;  | Done Healing Network              |
+| NETWORK_HEAL_STARTED        |            |           | Started Healing Network           |
+| NETWORK_HEAL_STOPPED        |            |           | Stopped Healing Network           |
+| CONTROLLER_RESET_COMPLETE   |            |           | The controller was reset          |
+| VALUE_UPDATED               | &#10003;   | &#10003;  | A Value Was Updated               |
+| VALUE_NOTIFICATION          | &#10003;   | &#10003;  | A Value Notification Was Received |
+| NOTIFICATION                | &#10003;   | &#10003;  | A Notification Was Received       |
+| WAKE_UP                     | &#10003;   |           | A Node Has Woken Up               |
+| SLEEP                       | &#10003;   |           | A Node Has Gone To Sleep          |
+| INTERVIEW_COMPLETE          | &#10003;   |           | The node has been interviewed     |
+| INTERVIEW_FAILED            | &#10003;   | &#10003;  | Could not interview node          |
+| INTERVIEW_STARTED           | &#10003;   |           | Node interview started            |
+| NODE_LIST                   |            | &#10003;  | Response to getNodes              | 
+| VALUE_ID_LIST               | &#10003;   | &#10003;  | Response to getDefinedValueIDs    | 
+| GET_VALUE_RESPONSE          | &#10003;   | &#10003;  | Response to getValue              | 
+| GET_VALUE_METADATA_RESPONSE | &#10003;   | &#10003;  | Response to getValueMetadata      | 
+| ASSOCIATION_GROUPS          | &#10003;   | &#10003;  | Response to getAssociations       |  
+| ALL_ASSOCIATION_GROUPS      | &#10003;   | &#10003;  | Response to getAllAssociations    |  
+| ASSOCIATIONS                | &#10003;   | &#10003;  | Response to getAssociations       |  
+| ALL_ASSOCIATIONS            | &#10003;   | &#10003;  | Response to getAllAssociations    |  
+| ASSOCIATIONS_ADDED          | &#10003;   |           | Associations Were Added           |  
+| ASSOCIATIONS_REMOVED        | &#10003;   |           | Associations Were Removed         |  
+| ALL_ASSOCIATIONS_REMOVED    | &#10003;   |           | All Associations Were Removed     |  
+| VALUE_DB                    |            | &#10003;  | Response to getValueDB            |  
+| NODE_NEIGHBORS              | &#10003;   | &#10003;  | Response to getNodeNeighbors      |  
+| NODE_KEEP_AWAKE             | &#10003;   | &#10003;  | Response to keepNodeAwake         |  
+| CURRENT_RF_REGION           |            | &#10003;  | Response to getRFRegion           |  
+| RF_REGION_SET               |            | &#10003;  | Response to setRFRegion           |  
+| RF_STATUS                   |            | &#10003;  | Response to toggleRF              |  
+| FIRMWARE_UPDATE_COMPLETE    | &#10003;   | &#10003;  | Firmware Update finished          |  
+| FIRMWARE_UPDATE_STARTED     | &#10003;   | &#10003;  | Firmware Update Started           |  
+| FIRMWARE_UPDATE_ABORTED     | &#10003;   |           | Firmware Update Aborted           |  
+| NODE_STATISTICS             |            | &#10003;  | Response to getNodeStatistics     |  
+| CONTROLER_STATISTICS        |            | &#10003;  | Response to getControllerStatistics |  
