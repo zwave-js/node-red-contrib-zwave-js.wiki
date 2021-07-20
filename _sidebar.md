@@ -1,5 +1,5 @@
 ## [Getting Started](getting-started)
-* [Before you begin](before-you-begin)
+* [Before you begin](getting-started#before-you-begin)
 
 ## Node Types
 * [Z-Wave JS](Z‐Wave-JS)
