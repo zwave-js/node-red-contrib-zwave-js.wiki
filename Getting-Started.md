@@ -32,5 +32,5 @@ If you prefer, see below for other install methods
 ## Installing from command line
 Navigate to the `.node-red` directory and run the normal npm routines.
  - `cd /home/pi/.node-red`
- - npm `install node-red-contrib-zwave-js@latest`
+ - `npm install node-red-contrib-zwave-js@latest`
  - Restart node-red
