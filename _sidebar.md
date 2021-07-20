@@ -1,7 +1,5 @@
-## Installing
-* [Node-Red (Standalone)](Standard-Install)
-  * [VIA command prompt](Command-Prompt-Install)
-* [Node-Red (Home Assistant)](HA-Install)
+## [Getting Started](getting-started)
+* [Before you begin](before-you-begin)
 
 ## Node Types
 * [Z-Wave JS](Z‐Wave-JS)
