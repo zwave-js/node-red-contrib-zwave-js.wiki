@@ -1,7 +1,7 @@
 ## [Getting Started](getting-started)
 * [Before you begin](getting-started#before-you-begin)
 * [Installing](getting-started#installing)
-  * [From Command Line](getting-started#install-from-command-line)
+  * [From Command Line](getting-started#installing-from-command-line)
 
 ## Node Types
 * [Z-Wave JS](Z‐Wave-JS)
