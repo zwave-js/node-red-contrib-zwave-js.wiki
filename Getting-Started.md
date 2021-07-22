@@ -23,7 +23,7 @@ Host Specific.
    - Set NPM Visual Studio version `npm config set msvs_version 20##`
 
 ## Installing
-Installing the node, is no different to installing other node-red modules.  
+Installing the node, is no different to installing other node-red module - Just use the palette menu  
 The install process might take a minute or 2, as it will build some native NodeJS Modules (the serialports package).  
 
 If you prefer, see below for other install methods
