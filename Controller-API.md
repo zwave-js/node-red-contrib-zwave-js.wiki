@@ -13,3 +13,16 @@ let Message = {
 }
 return Message
 ```
+
+## abortFirmwareUpdate
+Aborts a firmware update
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "abortFirmwareUpdate",
+        params: [<NodeID>]
+    }
+}
+return Message
+```
