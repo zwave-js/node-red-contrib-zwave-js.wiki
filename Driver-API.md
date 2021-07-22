@@ -1,7 +1,7 @@
 The Driver API, contains a small set of methods to aid in your setup. It also allows to obtain some network stats
 
 ## getValueDB
-get the entire Value Database for your Network.
+Get the entire Value Database for your Network.
 ```javascript
 let Message = {
     payload: {
