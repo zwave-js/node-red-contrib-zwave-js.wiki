@@ -26,3 +26,15 @@ let Message = {
 }
 return Message
 ```
+
+## getRFRegion
+Obtains the RF Region of your USB Stick
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "getRFRegion"
+    }
+}
+return Message
+```
