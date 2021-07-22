@@ -73,3 +73,6 @@ See the event table below, for all possible events:
 | FIRMWARE_UPDATE_ABORTED     | &#10003;   |           | Firmware Update Aborted           |  
 | NODE_STATISTICS             |            | &#10003;  | Response to getNodeStatistics     |  
 | CONTROLER_STATISTICS        |            | &#10003;  | Response to getControllerStatistics |  
+
+## Outgoing Messages
+Sending a command, is no different to anything else in node red, wrap it in a `payload` object
