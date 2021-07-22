@@ -4,7 +4,7 @@
   * [From Command Line](getting-started#installing-from-command-line)
   * [Home Assistant Users](getting-started#home-assistant-users)
 
-## Node Types
+## [Node Types](node-types)
 * [Z-Wave JS](Z‐Wave-JS)
 * [Z-Wave Device](Z‐Wave-Device)
 
