@@ -93,4 +93,4 @@ In this example, we are using the CC API, and setting a value for the Binary Swi
 
 `mode` is certainly always going to be needed, but the rest are dependant on the combination of `mode` and `method`.  
 
-Now that you understand the basics, Explore the Pages for each API, that you can be used.
+So, now that you understand the basics, Explore the Pages for each API, that can be used.
