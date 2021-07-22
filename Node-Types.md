@@ -1,5 +1,25 @@
 There are 2 Node Types, that gets installed. `zwave-js` and `zwave-device`
 
-Lets begin with the most important - `zwave-js`
+Lets begin with the most important.
 
-![Image](../ControllerNode.PNG)  
+## ZWave-JS
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/ControllerNode.PNG)  
+This is the main Node, it is the node that is responsible for everything, and also serves as the configuration for your USB Z-Wave radio.  
+The main node, can both send and receive commands to/from all your devices.  
+
+To configure it, double click the node, when it is in your flow, and provide at least, your USB serial port address/name.
+
+Note: Only 1 copy of this node, can be deployed.
+
+
+## ZWave-Device
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/FilterNode.PNG)  
+The Swiss army knife!
+
+This node, works in conjunction with the `zwave-js` node above, so ensure it is in a deployed state.  
+This node is extremely flexible, it can:
+
+ - Work with 1 device, or many.
+ - be used in a Subflow with variable support
+ - Set up to use Multicast (for supported devices)
+ - Be configured as a Send, Receive or 2 way node in your flow
