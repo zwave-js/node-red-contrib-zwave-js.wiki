@@ -1,4 +1,9 @@
-All events in your z-wave network, will be injected into your flow via the **Z-Wave Controller** node and the **Z-Wave Device** node, if you have set that up, and the event is for the specified node(s)  
+The messages you receive and send are of a typical payload.  
+the module only works with a `payload` object, and does employ the use of `topic`.
+
+## Incoming Messages
+
+All events in your z-wave network, will be injected into your flow via the **ZWave JS Controller** node and the **ZWave Device** node, if you have set that up, and the event is for the specified node(s)  
 
 The event payload will have the following shape.  
 
