@@ -35,4 +35,22 @@ Navigate to the `.node-red` directory and run the normal npm routines.
  - Restart node-red
 
 ## Home Assistant Users
-Note! This module is not designed for (and will not work) with the Z-Wave JS driver in Home Assistant
+Note! This module is not designed for (and will not work) with the Z-Wave JS driver in Home Assistant.  
+If however, you use HA, but still want to use this node, in the Node-Red plugin, continuing reading.
+
+  - Do not attempt to install this node, via the palette menu - it will likely not install some serial port stuff.  
+  - Edit the Node Red add-on configuration as below (specifically  **system_packages** and **npm_packages**)
+  - Restart the add-on/Node Red - and you should be ready to go.  
+
+```yaml
+system_packages:
+  - make
+  - python3
+  - g++
+  - gcc
+  - linux-headers
+  - udev
+npm_packages:
+  - serialport
+  - node-red-contrib-zwave-js
+```
