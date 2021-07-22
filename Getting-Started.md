@@ -26,7 +26,7 @@ Host Specific.
 Installing the node, is no different to installing other node-red module - Just use the palette menu  
 The install process might take a minute or 2, as it will build some native NodeJS Modules (the serialports package).  
 
-If you prefer, see below for other install methods
+If you prefer to use the command line, see below.
 
 ## Installing from command line
 Navigate to the `.node-red` directory and run the normal npm routines.
