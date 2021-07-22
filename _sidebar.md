@@ -10,7 +10,7 @@
 
 ## [User Interface Tab](User-Interface)
 
-## [Node Events](Node-Events)
+## [Payload Messaging Format](Payload-Messaging-Format)
 * [Event Table](Node-Events#event-table)
 
 
