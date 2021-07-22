@@ -9,6 +9,7 @@ Values received from this API, are from a cache, and not directly from the devic
 Of course the cache itself, is updated as and when Z-Wave device send updates.
 
 ## getDefinedValueIDs
+Get the list of ValueIDs for a Node
 ```javascript
 let Message = {
     payload: {
@@ -20,6 +21,7 @@ let Message = {
 return Message
 ```
 ## getValueMetadata
+Get the metadata/structure of a Value
 ```javascript
 let Message = {
     payload: {
@@ -32,6 +34,7 @@ let Message = {
 return Message
 ```
 ## setValue
+Sets a Value
 ```javascript
 let Message = {
     payload: {
@@ -44,6 +47,7 @@ let Message = {
 return Message
 ```
 ## setValue (With options)
+Sets a Value, whilst adding some behavioural properties to it
 ```javascript
 let Options = {
     transitionDuration:"1m10s", // Multilevel Switch
@@ -60,6 +64,7 @@ let Message = {
 return Message
 ```
 ## getValue
+Obtains a Value
 ```javascript
 let Message = {
     payload: {
@@ -72,6 +77,7 @@ let Message = {
 return Message
 ```
 ## pollValue
+Poll the device, causing a Cached Value to be updated.
 ```javascript
 let Message = {
     payload: {
