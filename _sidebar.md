@@ -8,7 +8,7 @@
 * [Z-Wave JS](node-types#ZWave-JS)
 * [Z-Wave Device](node-types#ZWave-Device)
 
-## User Interface Tab (User-Interface)
+## [User Interface Tab](User-Interface)
 
 ## [Node Events](Node-Events)
 * [Event Table](Node-Events#event-table)
