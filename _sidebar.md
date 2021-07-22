@@ -17,8 +17,8 @@
 
 
 ## [Controller API](Controller-API)
-* beginFirmwareUpdate
-* abortFirmwareUpdate
+* [beginFirmwareUpdate](Controller-API#beginFirmwareUpdate)
+* [abortFirmwareUpdate](Controller-API#abortFirmwareUpdate)
 * getRFRegion
 * setRFRegion
 * toggleRF
