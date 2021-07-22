@@ -11,7 +11,8 @@
 ## [User Interface Tab](User-Interface)
 
 ## [Payload Messaging Format](Payload-Messaging-Format)
-* [Event Table](Node-Events#event-table)
+* [Incoming Messages](Payload-Messaging-Format#Incoming-Messages)
+  * [Event Table](Payload-Messaging-Format#event-table)
 
 
 ## [Controller API](Controller-API)
