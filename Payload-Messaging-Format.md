@@ -77,8 +77,8 @@ See the event table below, for all possible events:
 ## Outgoing Messages
 Sending a command, is no different to anything else in node red, wrap it in a `payload` object
 
-The shape of your message, will form the below structure.
-In this example, we are using the CC API, and set a value for the Binary Switch CC on node 5
+The shape of your message, will form the below structure.  
+In this example, we are using the CC API, and setting a value for the Binary Switch CC on node 5
 ```javascript
 {
   payload: {
