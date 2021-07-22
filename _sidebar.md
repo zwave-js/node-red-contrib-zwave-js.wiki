@@ -5,11 +5,10 @@
   * [Home Assistant Users](getting-started#home-assistant-users)
 
 ## [Node Types](node-types)
-* [Z-Wave JS](Z‐Wave-JS)
-* [Z-Wave Device](Z‐Wave-Device)
+* [Z-Wave JS](node-types#ZWave-JS)
+* [Z-Wave Device](node-types#ZWave-Device)
 
-## User Interface Tab
-* [About The User Interface](User-Interface)
+## User Interface Tab (User-Interface)
 
 ## [Node Events](Node-Events)
 * [Event Table](Node-Events#event-table)
