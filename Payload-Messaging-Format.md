@@ -1,4 +1,4 @@
-The messages you receive and send are of a typical payload.  
+The messages you send and receive are of a typical payload.  
 the module only works with a `payload` object, and does employ the use of `topic`.
 
 ## Incoming Messages
