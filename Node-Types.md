@@ -8,7 +8,6 @@ This is the main Node, it is the node that is responsible for everything, and al
 The main node, can both send and receive commands to/from all your devices, it also supports all commands.  
 
 To configure it, double click the node, when it is in your flow, and provide at least, your USB serial port address/name.
-
 Note: Only 1 copy of this node, can be deployed.
 
 
