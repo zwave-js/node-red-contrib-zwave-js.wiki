@@ -6,6 +6,7 @@ Lets begin with the most important.
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/ControllerNode.PNG)  
 This is the main Node, it is the node that is responsible for everything,  and also serves as  
 the configuration for your USB Z-Wave radio.  
+
 The main node, can both send and receive commands to/from all your devices, it also supports all commands.  
 
 To configure it, double click the node, when it is in your flow, and provide at least, your USB serial port address/name.
