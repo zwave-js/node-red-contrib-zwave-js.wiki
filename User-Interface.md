@@ -1,4 +1,4 @@
-The User Interface tab, allows for a quick, simple, and Intuitive management, of your Z-Wave Network.  
+The User Interface tab, allows for a quick, simple, and Intuitive management experience, of your Z-Wave Network.  
 it contains Interfaces for:
  - Firmware Updating
  - Network Topology Maps
