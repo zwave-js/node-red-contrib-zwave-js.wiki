@@ -1,19 +1,19 @@
 The messages you send and receive are of a typical payload.  
-the module only works with a `payload` object, and does employ the use of `topic`.
+the module only works with a `payload` object, and does employ the use of `topic` or any other `msg` part.
 
-## Incoming Messages
+## Incoming Messages (messages from Z-wave into Node-RED)
 
 All events in your z-wave network, will be injected into your flow via the **ZWave JS Controller** node and the **ZWave Device** node, if you have set that up, and the event is for the specified node(s)  
 
-The event payload will have the following shape.  
+The event messages coming "out" of a z-wave node will have the following shape.  
 
-```javascript
+```json
 {
-  payload: {
-    node: 10,
-    event: "SOME_EVENT",
-    object: {},
-    timestamp: "23-12-2020T12:23:23+000",
+  "payload": {
+    "node": 10,
+    "event": "SOME_EVENT",
+    "object": {},
+    "timestamp": "23-12-2020T12:23:23+000",
   }
 }
 ```
@@ -21,7 +21,7 @@ The event payload will have the following shape.
 The contents of `object` differs between the type of `event`, an object may not even be provided, if no data is to be utilized.  
 The same can be said for `node`, if the event is not node specific, then it will not be provided.
 
-Detailing all object types, might make for some unpleasant reading, it is best to attach a debug node, to see the event body, if one is present.
+Detailing all object types might make for some unpleasant reading; it is best to attach a debug node to simply watch the messages as they are emitted. This will help you learn the functionality of your device.
 
 See the event table below, for all possible events:
 
@@ -74,23 +74,26 @@ See the event table below, for all possible events:
 | NODE_STATISTICS             |            | &#10003;  | Response to getNodeStatistics     |  
 | CONTROLER_STATISTICS        |            | &#10003;  | Response to getControllerStatistics |  
 
-## Outgoing Messages
-Sending a command, is no different to anything else in node red, wrap it in a `payload` object
+## Outgoing Messages (messages from Node-RED sent to Z-wave)
 
-The shape of your message, will form the below structure.  
+Sending a command is no different to anything else in node red, wrap it in a `msg.payload` object
+
+The shape of your message will match the form of the below structure.
+
 In this example, we are using the CC API, and setting a value for the Binary Switch CC on node 5
-```javascript
+```json
 {
-  payload: {
-    node: 5,
-    mode: "CCAPI",
-    cc: "Binary Switch",
-    method: "set",
-    params: [true]
+  "payload": {
+    "node": 5,
+    "mode": "CCAPI",
+    "cc": "Binary Switch",
+    "method": "set",
+    "params": [true]
   }
 }
 ```
 
-`mode` is certainly always going to be needed, but the rest are dependant on the combination of `mode` and `method`.  
+`mode` is certainly always going to be needed, but the rest are dependent on the combination of `mode`, `method`, and which node you're sending to (i.e. the device node will not always require `node` value).  
 
-So, now that you understand the basics, Explore the Pages for each API, that can be used.
+<!--NOTE TO FUTURE EDITOR: Make these things links?-->
+So, now that you understand the basics- explore the pages for each API, details for how the `Controller Node` and `Device Node` work, and start interacting with your devices! 
