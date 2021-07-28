@@ -1,0 +1,1 @@
+The Associations API allows you to manage automation between specific devices, using the Z-Wave Associations Specifcations
