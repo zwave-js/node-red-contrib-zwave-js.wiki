@@ -11,7 +11,7 @@
 ## [User Interface Tab](User-Interface)
 
 ## [Payload Messaging Format](Payload-Messaging-Format)
-* [Incoming Messages](Payload-Messaging-Format#Incoming-Messages)
+* [Incoming Messages](Payload-Messaging-Format#incoming-messages-messages-from-z-wave-into-node-red)
   * [Event Table](Payload-Messaging-Format#event-table)
 * [Outgoing Messages](Payload-Messaging-Format#Outgoing-Messages)
 
