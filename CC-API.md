@@ -90,7 +90,7 @@ namely a `property` and sometimes `propertyKey`.
 Whilst you can provide properties to override this query, such as an `endpoint`, and the `commandClass`, it is best to allow the driver to control this. For special circumstances however, you are free to modify it.
 
 ## Z-Wave JS Enum Values
-Some of the CC's use enums for there values, an example is the User Code CC.
+Some of the CC's use enums for their values, an example is the User Code CC.
 When creating a new user, you specify the user status, and Z-Wave JS makes it easy to do so, using an Enum as below.
 
 ```typescript
