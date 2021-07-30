@@ -57,6 +57,7 @@
 ## [CC API](CC-API)
 * [Examples](CC-API#Examples)
 * [Forcing Updates](CC-API#Forcing-Updates)
+* [Using Enums](CC-API#z-wave-js-enum-values)
 
 ## [Value API](Value-API)
 * [getDefinedValueIDs](Value-API#getDefinedValueIDs)
