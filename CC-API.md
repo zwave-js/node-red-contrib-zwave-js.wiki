@@ -91,7 +91,7 @@ Whilst you can provide properties to override this query, such as an `endpoint`,
 
 ## Z-Wave JS Enum Values
 Some of the CC's use enums for there values, an example is the User Code CC.
-When creating a new user, you specify the user status, and Z-Wave JS makes it easy to to so, using an Enum as below.
+When creating a new user, you specify the user status, and Z-Wave JS makes it easy to do so, using an Enum as below.
 
 ```typescript
 export enum UserIDStatus {
@@ -103,6 +103,7 @@ export enum UserIDStatus {
     StatusNotAvailable = 0xfe,
 }
 ```
+To use an enum in your message, you specify an Enum to reference, in your message like below.
 ```javascript
 let Message = {
     payload: {
@@ -116,3 +117,4 @@ let Message = {
 }
 return Message;
 ```
+The above will then convert parameter 1 (the 2nd parameter) to 0x01
