@@ -103,7 +103,7 @@ export enum UserIDStatus {
     StatusNotAvailable = 0xfe,
 }
 ```
-To use an enum in your message, you specify an Enum to reference, in your message like below.
+To use an enum in your message, you specify an Enum to reference from Z-Wave JS, like below.
 ```javascript
 let Message = {
     payload: {
