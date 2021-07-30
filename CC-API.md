@@ -46,6 +46,20 @@ let Message = {
 return Message
 ```
 
+In order to set a configuration value using CC API, you can send a message with `"params": [param number, param size, param value]`. This example shows setting configuration parameter 3 for node 37:
+```javascript
+let Message = {
+    payload: {
+        mode: "CCAPI",
+        node: 37,
+        cc: "Configuration",
+        method: "set",
+        params: [3,4,1] // [param number, param value, param length]
+    }
+}
+return Message
+```
+
 For a complete list of CC's and their methods, Please go [Here](https://zwave-js.github.io/node-zwave-js/#/api/CCs/index)
 
 ## Forcing Updates
