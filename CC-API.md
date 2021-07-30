@@ -88,3 +88,31 @@ The properties in the  **forceUpdate** object, are those that are provided in **
 namely a `property` and sometimes `propertyKey`.
 
 Whilst you can provide properties to override this query, such as an `endpoint`, and the `commandClass`, it is best to allow the driver to control this. For special circumstances however, you are free to modify it.
+
+## Z-Wave JS Enum Values
+Some of the CC's use enums for there values, an example is the User Code CC.
+When creating a new user, you specify the user status, and Z-Wave JS makes it easy to to so, using an Enum as below.
+
+```typescript
+export enum UserIDStatus {
+    Available = 0x00,
+    Enabled,
+    Disabled,
+    Messaging,
+    PassageMode,
+    StatusNotAvailable = 0xfe,
+}
+```
+```javascript
+let Message = {
+    payload: {
+        node: 5,
+        mode: "CCAPI",
+        cc: "User Code",
+        method: "set",
+        enums: {1:"UserIDStatus"}, // {Paramater Index: Enum name, Paramater Index: Enum name}
+        params: [5,"Enabled","1234"] // User 5, User Status, User Code
+    }
+}
+return Message;
+```
