@@ -104,3 +104,31 @@ let Message = {
 }
 return Message
 ```
+
+## setNodeName
+Sets the name of a node.  
+If the Node supports the `Node Naming and Location` CC, the value is also written to the device
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "setNodeName",
+        params: [<NodeID>,'Some Name']
+    }
+}
+return Message
+```
+
+## setNodeLocation
+Sets the location of the node 
+If the Node supports the `Node Naming and Location` CC, the value is also written to the device
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "setNodeLocation",
+        params: [<NodeID>,'Some Name']
+    }
+}
+return Message
+```
