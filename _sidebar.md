@@ -19,9 +19,9 @@
 ## [Controller API](Controller-API)
 * [beginFirmwareUpdate](Controller-API#beginFirmwareUpdate)
 * [abortFirmwareUpdate](Controller-API#abortFirmwareUpdate)
-* getRFRegion
-* setRFRegion
-* toggleRF
+* [getRFRegion](Controller-API#getRFRegion)
+* [setRFRegion](Controller-API#setRFRegion)
+* [toggleRF](Controller-API#toggleRF)
 * getNodes
 * keepNodeAwake
 * getNodeNeighbors
