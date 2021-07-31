@@ -79,7 +79,8 @@ return Message
 ```
 
 ## keepNodeAwake
-Keeps a node awake until, its been allowed to fall back to sleep.
+Keeps a node awake, until it's been allowed to fall back to sleep.  
+Remember to switch back to `false`, else you could drain the battery of your device 
 ```javascript
 let Message = {
     payload: {
