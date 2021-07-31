@@ -25,8 +25,8 @@
 * [getNodes](Controller-API#getNodes)
 * [keepNodeAwake](Controller-API#keepNodeAwake)
 * [getNodeNeighbors](Controller-API#getNodeNeighbors)
-* setNodeName
-* setNodeLocation
+* [setNodeName](Controller-API#setNodeName)
+* [setNodeLocation](Controller-API#setNodeLocation)
 * refreshInfo
 * hardReset
 * beginHealingNetwork
