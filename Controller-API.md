@@ -127,7 +127,7 @@ let Message = {
     payload: {
         mode: "ControllerAPI",
         method: "setNodeLocation",
-        params: [<NodeID>,'Some Name']
+        params: [<NodeID>,'Some Location']
     }
 }
 return Message
