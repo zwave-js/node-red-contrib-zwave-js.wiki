@@ -52,7 +52,7 @@ return Message
 ```
 
 ## toggleRF
-turns or of the usb Radio 
+Turns on or off the usb Radio 
 ```javascript
 let Message = {
     payload: {
