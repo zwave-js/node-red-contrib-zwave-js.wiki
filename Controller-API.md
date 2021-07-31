@@ -91,3 +91,16 @@ let Message = {
 }
 return Message
 ```
+
+## getNodeNeighbors
+Returns the reported Neighbors, for a node as reported by the controller
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "getNodeNeighbors",
+        params: [<NodeID>]
+    }
+}
+return Message
+```
