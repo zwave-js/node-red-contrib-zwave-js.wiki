@@ -65,3 +65,28 @@ let Message = {
 }
 return Message
 ```
+
+## getNodes
+Fetches a list of all nodes
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "getNodes"
+    }
+}
+return Message
+```
+
+## keepNodeAwake
+Keeps a node awake until, its been allowed to fall back to sleep.
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "keepNodeAwake",
+        params: [<NodeID>, true | false]
+    }
+}
+return Message
+```
