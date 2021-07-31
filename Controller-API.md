@@ -41,11 +41,13 @@ return Message
 
 ## setRFRegion
 Sets the RF Region of your USB Stick
+Go [Here](https://zwave-js.github.io/node-zwave-js/#/api/controller?id=configuring-the-z-wave-radio) for a list of regions
 ```javascript
 let Message = {
     payload: {
         mode: "ControllerAPI",
-        method: "setRFRegion"
+        method: "setRFRegion",
+        params:["Europe"]
     }
 }
 return Message
