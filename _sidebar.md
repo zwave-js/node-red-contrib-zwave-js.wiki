@@ -22,9 +22,9 @@
 * [getRFRegion](Controller-API#getRFRegion)
 * [setRFRegion](Controller-API#setRFRegion)
 * [toggleRF](Controller-API#toggleRF)
-* getNodes
-* keepNodeAwake
-* getNodeNeighbors
+* [getNodes](Controller-API#getNodes)
+* [keepNodeAwake](Controller-API#keepNodeAwake)
+* [getNodeNeighbors](Controller-API#getNodeNeighbors)
 * setNodeName
 * setNodeLocation
 * refreshInfo
