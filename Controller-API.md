@@ -120,7 +120,7 @@ return Message
 ```
 
 ## setNodeLocation
-Sets the location of the node 
+Sets the location of the node  
 If the Node supports the `Node Naming and Location` CC, the value is also written to the device
 ```javascript
 let Message = {
