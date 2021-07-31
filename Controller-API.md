@@ -47,7 +47,7 @@ let Message = {
     payload: {
         mode: "ControllerAPI",
         method: "setRFRegion",
-        params:["Europe"]
+        params: ["Europe"]
     }
 }
 return Message
@@ -60,7 +60,7 @@ let Message = {
     payload: {
         mode: "ControllerAPI",
         method: "toggleRF",
-        params:[true]
+        params: [true]
     }
 }
 return Message
