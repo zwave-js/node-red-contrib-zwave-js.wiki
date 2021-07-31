@@ -38,3 +38,28 @@ let Message = {
 }
 return Message
 ```
+
+## setRFRegion
+Sets the RF Region of your USB Stick
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "setRFRegion"
+    }
+}
+return Message
+```
+
+## toggleRF
+turns or of the usb Radio 
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "toggleRF",
+        params:[true]
+    }
+}
+return Message
+```
