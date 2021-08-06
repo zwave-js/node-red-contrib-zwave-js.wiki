@@ -196,8 +196,9 @@ return Message
 ```
 
 ## replaceFailedNode
-Replaces a no longer communicating node from the network,  
-the 2nd parameter states if the inclusion process for the new node, will be made non secure
+Replaces a no longer communicating node from the network.  
+The 2nd parameter states if the inclusion process for the replacement node, will be non secure,  
+if not provided - inclusion will be attempted in secure mode.
 ```javascript
 let Message = {
     payload: {
