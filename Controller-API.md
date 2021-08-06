@@ -305,4 +305,4 @@ let Message = {
 return Message
 ```
 
-**SOF**, **Total Length**, **REQ** & the Serial API Checksum will be provided for you.
+The serial API parts will be provided for you internally.
