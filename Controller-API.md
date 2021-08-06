@@ -132,3 +132,52 @@ let Message = {
 }
 return Message
 ```
+
+## refreshInfo
+Re-interviews a z-wave device
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "refreshInfo",
+        params: [<NodeID>]
+    }
+}
+return Message
+```
+
+## hardReset
+Resets your USB Z-Wave stick
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "hardReset"
+    }
+}
+return Message
+```
+
+## beginHealingNetwork
+Start a network wide heal
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "beginHealingNetwork"
+    }
+}
+return Message
+```
+
+## stopHealingNetwork
+Stops a network heal that is in progress.
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "stopHealingNetwork"
+    }
+}
+return Message
+```
