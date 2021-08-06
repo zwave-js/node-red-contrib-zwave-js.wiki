@@ -260,3 +260,32 @@ let Message = {
 }
 return Message
 ```
+
+## proprietaryFunction
+Some controllers have proprietary functions built in.  
+One example is to disable the LED on the Aeotec Gen5 Z Stick.  
+
+The first argument is the manufacture function ID, and the 2nd is the data portion for that request.  
+As an example, this byte array [0x01, 0x08, 0x00, 0xF2, 0x51, 0x01, 0x00, 0x05, 0x01, 0x51]. 
+disables the LED on the GEN 5 Z-Stick, breaking it down we have:  
+0x01 - SOF
+0x08 - Total Length  
+0x00 - REQ  
+0xF2 - Aeotec Set Configuration Function  
+0x51 - LED Configuration  
+0x01 - Configuration Value Size  
+0x00 - Value 
+0x05 - ??  
+0x01 - ??  
+0x51 - Serial API Checksum  
+
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "proprietaryFunction",
+        params: [0xF2, OffBufferData]
+    }
+}
+return Message
+```
