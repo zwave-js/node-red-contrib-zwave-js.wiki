@@ -209,3 +209,55 @@ let Message = {
 }
 return Message
 ```
+
+## beginInclusion
+Begins an inclusion process
+The parameter states if the inclusion process for the new node, will be non secure,  
+if not provided - inclusion will be attempted in secure mode.
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "beginInclusion",
+        params: [true]
+    }
+}
+return Message
+```
+
+## stopInclusion
+Stop an inclusion process
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "stopInclusion",
+        params: [true]
+    }
+}
+return Message
+```
+
+## beginExclusion
+Begins an exclusion process
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "beginExclusion"
+    }
+}
+return Message
+```
+
+## stopExclusion
+Stop an exclusion process
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "stopExclusion"
+    }
+}
+return Message
+```
