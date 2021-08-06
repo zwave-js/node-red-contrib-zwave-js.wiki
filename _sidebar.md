@@ -40,13 +40,13 @@
 * [proprietaryFunction](Controller-API#proprietaryFunction)
 
 ## [Associations API](Associations-API)
-* getAssociationGroups
-* getAllAssociationGroups
-* getAssociations
-* getAllAssociations
-* addAssociations
-* removeAssociations
-* removeNodeFromAllAssociations
+* [getAssociationGroups](Associations-API#getAssociationGroups)
+* [getAllAssociationGroups](Associations-API#getAllAssociationGroups)
+* [getAssociations](Associations-API#getAssociations)
+* [getAllAssociations](Associations-API#getAllAssociations)
+* [addAssociations](Associations-API#addAssociations)
+* [removeAssociations](Associations-API#removeAssociations)
+* [removeNodeFromAllAssociations](Associations-API#removeNodeFromAllAssociations)
 
 ## [Driver API](Driver-API)
 * [getValueDB](Driver-API#getValueDB)
