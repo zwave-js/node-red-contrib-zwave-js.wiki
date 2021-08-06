@@ -27,10 +27,10 @@
 * [getNodeNeighbors](Controller-API#getNodeNeighbors)
 * [setNodeName](Controller-API#setNodeName)
 * [setNodeLocation](Controller-API#setNodeLocation)
-* refreshInfo
-* hardReset
-* beginHealingNetwork
-* stopHealingNetwork
+* [refreshInfo](Controller-API#refreshInfo)
+* [hardReset](Controller-API#hardReset)
+* [beginHealingNetwork](Controller-API#beginHealingNetwork)
+* [stopHealingNetwork](Controller-API#stopHealingNetwork)
 * removeFailedNode
 * replaceFailedNode
 * beginInclusion
