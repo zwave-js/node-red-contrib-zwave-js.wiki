@@ -276,7 +276,7 @@ disables the LED on the GEN 5 Z-Stick, breaking it down we have:
 **0xF2** - Aeotec Set Configuration Function  
 0x51 - LED Configuration  
 0x01 - Configuration Value Size  
-0x00 - Value 
+0x00 - Value  
 0x05 - ??  
 0x01 - ??  
 0x51 - Serial API Checksum  
