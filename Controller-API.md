@@ -181,3 +181,30 @@ let Message = {
 }
 return Message
 ```
+
+## removeFailedNode
+Removes a no longer communicating node from the network
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "removeFailedNode",
+        params: [<NodeID>]
+    }
+}
+return Message
+```
+
+## replaceFailedNode
+Replaces a no longer communicating node from the network,  
+the 2nd parameter states if the inclusion process for the new node, will be made non secure
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "replaceFailedNode",
+        params: [<NodeID>, true]
+    }
+}
+return Message
+```
