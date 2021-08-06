@@ -61,13 +61,39 @@ return Message
 ```
 
 ## addAssociations
-Add the collection of Associations, to the specified address and group ID
+Adds the collection of Associations, to the specified address and Group ID
 ```javascript
 let Message = {
     payload: {
         mode: "ControllerAPI",
         method: "addAssociations",
         params: [<AssociationAddress>,<GroupID>,[<AssociationAddress>,<AssociationAddress>]]
+    }
+}
+return Message
+```
+
+## removeAssociations
+Removes the the collection of Associations from the Association Address and Group ID
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "removeAssociations",
+        params: [<AssociationAddress>,<GroupID>,[<AssociationAddress>,<AssociationAddress>]]
+    }
+}
+return Message
+```
+
+## removeNodeFromAllAssociations
+Removes the specified node, form all associations
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "removeNodeFromAllAssociations",
+        params: [<NodeID>]
     }
 }
 return Message
