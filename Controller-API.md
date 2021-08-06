@@ -285,19 +285,23 @@ This means we do:
 
 ```javascript
 /* 
-0x01 - SOF 0x08 - Total Length
-0x00 - REQ
-0xF2 - Aeotec Set Configuration Function
-┌ Data
+┌ Serial API Stuff
+| 0x01 - SOF 0x08 - Total Length
+| 0x00 - REQ
+| 0xF2 - Aeotec Set Configuration Function
+└ Serial API Stuff
+┌ User Request Data
 | 0x51 - LED Configuration
 | 0x01 - Configuration Value Size
 | 0x00 - Value
 | 0x05 - ??
 | 0x01 - ??
-└ Data
-0x51 - Serial API Checksum
+└ User Request Data
+┌ Serial API Stuff
+| 0x51 - Serial API Checksum
+└ Serial API Stuff
 */
-let OffBufferData = Buffer.from([0x51, 0x01, 0x00, 0x05, 0x01]) 
+let OffBufferData = Buffer.from([0x51, 0x01, 0x00, 0x05, 0x01]) /* User Request Data */
 let Message = {
     payload: {
         mode: "ControllerAPI",
