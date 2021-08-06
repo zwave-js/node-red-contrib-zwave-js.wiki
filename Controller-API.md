@@ -231,8 +231,7 @@ Stop an inclusion process
 let Message = {
     payload: {
         mode: "ControllerAPI",
-        method: "stopInclusion",
-        params: [true]
+        method: "stopInclusion"
     }
 }
 return Message
