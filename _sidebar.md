@@ -31,13 +31,13 @@
 * [hardReset](Controller-API#hardReset)
 * [beginHealingNetwork](Controller-API#beginHealingNetwork)
 * [stopHealingNetwork](Controller-API#stopHealingNetwork)
-* removeFailedNode
-* replaceFailedNode
-* beginInclusion
-* stopInclusion
-* beginExclusion
-* stopExclusion
-* proprietaryFunction
+* [removeFailedNode](Controller-API#removeFailedNode)
+* [replaceFailedNode](Controller-API#replaceFailedNode)
+* [beginInclusion](Controller-API#beginInclusion)
+* [stopInclusion](Controller-API#stopInclusion)
+* [beginExclusion](Controller-API#beginExclusion)
+* [stopExclusion](Controller-API#stopExclusion)
+* [proprietaryFunction](Controller-API#proprietaryFunction)
 
 ## [Associations API](Associations-API)
 * getAssociationGroups
