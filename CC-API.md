@@ -119,7 +119,7 @@ return Message;
 ```
 The above will then convert parameter 1 (the 2nd parameter) to 0x01
 
-## Method Return Mechanism.
+## Method Return Mechanism
 If the CCAPI method you are calling, yields a value (i.e a get type of request for instance),  
 The value that gets returned, can be traced back to 2 different locations.
 
