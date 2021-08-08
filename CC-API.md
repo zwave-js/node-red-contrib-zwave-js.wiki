@@ -119,25 +119,25 @@ return Message;
 ```
 The above will then convert parameter 1 (the 2nd parameter) to 0x01
 
-## Get value return mechanism.
+## Get value Return Mechanism.
 If the CCAPI method you are calling, yields a value (i.e a get type of request),  
 The value that gets returned, can be traced back to 2 different locations.
 
  - The returned object from the method its self.
- - And a VALUE_UPDATED event.
+ - And a VALUE_UPDATED event, that get triggered by the driver.
 
-For this reason, we don't return from the method directly, rather we depend on the event that gets triggered,  
-if we were to return from the method - you will end up with duplicated messages.
+For this reason, we don't return from the method directly, rather we depend on the event that gets triggered.  
+If we were to return from the method - you will end up with duplicated messages.
 
-However! some methods don't cause an event, and are only returned form the method.  
+However! some methods don't cause an event, and are only returned from the method.  
 So, for these we can include a property named `responseThroughEvent` and set it to `false`
 
 ```javascript
 let Message = {
     payload: {
         mode: "CCAPI",
-        node: 2,
-        cc: "Indicator",
+        node: 16,
+        cc: "Entry Control",
         method: "getSupportedKeys",
         responseThroughEvent: false
     }
@@ -145,4 +145,4 @@ let Message = {
 return Message
 ```
 
-This will result in a wait for the value, and will return directly from that
+This will make the module wait, and will return directly from the value that it returns.
