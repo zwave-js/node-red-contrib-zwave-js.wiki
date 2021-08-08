@@ -119,8 +119,8 @@ return Message;
 ```
 The above will then convert parameter 1 (the 2nd parameter) to 0x01
 
-## Get value Return Mechanism.
-If the CCAPI method you are calling, yields a value (i.e a get type of request),  
+## Method Return Mechanism.
+If the CCAPI method you are calling, yields a value (i.e a get type of request for instance),  
 The value that gets returned, can be traced back to 2 different locations.
 
  - The returned object from the method its self.
@@ -130,7 +130,7 @@ For this reason, we don't return from the method directly, rather we depend on t
 If we were to return from the method - you will end up with duplicated messages.
 
 However! some methods don't cause an event, and are only returned from the method.  
-So, for these we can include a property named `responseThroughEvent` and set it to `false`
+So, for these, we can include a property named `responseThroughEvent` and set it to `false`
 
 ```javascript
 let Message = {
