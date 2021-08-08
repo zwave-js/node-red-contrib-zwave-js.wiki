@@ -60,6 +60,7 @@ Welcome to the **node-red-contrib-zwave-js** Wiki.
 * [Examples](CC-API#Examples)
 * [Forcing Updates](CC-API#Forcing-Updates)
 * [Using Enums](CC-API#z-wave-js-enum-values)
+* [Method Return Mechanism](CC-API#Method-Return-Mechanism)
 
 ## [Value API](Value-API)
 * [getDefinedValueIDs](Value-API#getDefinedValueIDs)
