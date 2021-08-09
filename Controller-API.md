@@ -160,6 +160,19 @@ let Message = {
 return Message
 ```
 
+## healNode
+Heals an Individual node
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "healNode",
+        params: [<NodeID>]
+    }
+}
+return Message
+```
+
 ## beginHealingNetwork
 Start a network wide heal
 ```javascript
