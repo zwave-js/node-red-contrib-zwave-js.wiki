@@ -29,6 +29,7 @@
 * [setNodeLocation](Controller-API#setNodeLocation)
 * [refreshInfo](Controller-API#refreshInfo)
 * [hardReset](Controller-API#hardReset)
+* [healNode](Controller-API#healNode)
 * [beginHealingNetwork](Controller-API#beginHealingNetwork)
 * [stopHealingNetwork](Controller-API#stopHealingNetwork)
 * [removeFailedNode](Controller-API#removeFailedNode)
