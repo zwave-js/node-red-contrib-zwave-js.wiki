@@ -39,6 +39,8 @@ See the event table below, for all possible events:
 | EXCLUSION_STARTED           |            |           | Exclude Mode Started              |
 | EXCLUSION_STOPPED           |            |           | Exclude Mode Stopped              |
 | EXCLUSION_FAILED            |            | &#10003;  | Exclude Failed                    |
+| NODE_HEAL_STARTED           | &#10003    |           | Started Healing A Node            |
+| NODE_HEAL_FINISHED          | &#10003    | &#10003;  | Finished Healing A Node           |
 | NETWORK_HEAL_DONE           |            | &#10003;  | Done Healing Network              |
 | NETWORK_HEAL_STARTED        |            |           | Started Healing Network           |
 | NETWORK_HEAL_STOPPED        |            |           | Stopped Healing Network           |
