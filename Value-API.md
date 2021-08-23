@@ -6,7 +6,7 @@ One benefit however, is that it confirms that Values are actually updated.
 
 **Important Note**:  
 Values received from this API, are from a cache, and not directly from the device.  
-Of course the cache itself, is updated as and when Z-Wave device send updates.
+Of course the cache itself, is updated as and when Z-Wave devices send updates.
 
 ## getDefinedValueIDs
 Get the list of ValueIDs for a Node
