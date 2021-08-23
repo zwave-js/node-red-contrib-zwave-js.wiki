@@ -4,7 +4,7 @@ using the Z-Wave Associations Specification. The commands make use of an `Associ
 /* The Association Address Object */
 {
     nodeId: Number,
-    endpoint: Number (optional - defaults to 0)
+    endpoint: Number /* (optional - defaults to 0) */
 }
 ```
 
