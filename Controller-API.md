@@ -1,5 +1,5 @@
 The Controller API, is used for network wide operations, but offers some utility methods also.  
-Its responsible for starting or stopping an Inclusion process for an example, as well as healing your network.
+Its responsible for healing your network as an example.
 
 Whilst _most_ of the below, can be achieved using the User Interface Tab, the User Interface its self, is making use of the below.
 
