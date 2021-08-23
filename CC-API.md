@@ -1,4 +1,6 @@
-The Z-Wave JS CC API, is a no fuss, to the point and easy to use API.
+The Z-Wave JS CC API, is a no fuss, to the point and easy to use API.  
+You can think of this API as a low level approach to the driver.  
+ 
  - Set the `cc`
  - Set the CC `method`
  - Provide any `params` the `method` needs.
