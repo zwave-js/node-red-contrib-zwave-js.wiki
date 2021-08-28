@@ -33,7 +33,7 @@ Like the main node, double click it, to configure it.
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
 A much much bigger Swiss army knife
 
-This node allows advanced filtration for the various value events, a node may send,  
+This node allows advanced filtration of the various value events, a node may send,  
 it further allows filtering the type of data that was updated i.e. a Motion Event, Air Temp changes, Door Sensors and so on.
 
-The UI panel on the right - can be used to provide the filter values, removing the need to write them your self, but of course, you can do so, if you prefer.
+The UI panel on the right - can be used to provide the filter values, removing the need to write them your self, but of course, you can do so if you prefer.
