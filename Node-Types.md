@@ -28,3 +28,10 @@ This node is extremely flexible, it can:
 
 One thing to note: It only supports device specific commands i.e `ValueAPI` or `CCAPI` (we will touch on that later).  
 Like the main node, double click it, to configure it.
+
+## Event-Filter
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
+A much much bigger Swiss army knife
+
+This node, allows advanced filtration for the various value events, a node may send,  
+it further allows filleting the type of data that was updated i.e. a Motion Event, Air Temp changes, Door Sensors and so on.
