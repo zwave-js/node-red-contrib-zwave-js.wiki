@@ -1,4 +1,4 @@
-There are 2 Node Types, that gets installed. `zwave-js` and `zwave-device`
+There are 3 Node Types, that gets installed. `zwave-js`, `zwave-device` and `event-filter`
 
 Lets begin with the most important.
 
@@ -30,7 +30,7 @@ One thing to note: It only supports device specific commands i.e `ValueAPI` or `
 Like the main node, double click it, to configure it.
 
 ## Event-Filter
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FillterNode.PNG)  
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
 A much much bigger Swiss army knife
 
 This node allows advanced filtration of the various value events, a node may send,  
