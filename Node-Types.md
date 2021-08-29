@@ -30,7 +30,7 @@ One thing to note: It only supports device specific commands i.e `ValueAPI` or `
 Like the main node, double click it, to configure it.
 
 ## Event-Filter
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FillterNode.PNG)  
 A much much bigger Swiss army knife
 
 This node allows advanced filtration of the various value events, a node may send,  
