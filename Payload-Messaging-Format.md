@@ -27,54 +27,55 @@ See the event table below, for all possible events:
 
 ## Event Table
 
-| event                       | node       | object    | Meaning                           |
-| --------------------------- | ---------- | --------- | --------------------------------- |  
-| NODE_ADDED                  | &#10003;   |           | A Node Was Added                  |
-| NODE_REMOVED                | &#10003;   |           | A Node Was Removed                |
-| NODE_NAME_SET               | &#10003;   |           | Node name was set                 |
-| NODE_LOCATION_SET           | &#10003;   |           | Node location was set             |
-| INCLUSION_STARTED           |            | &#10003;  | Include Mode Started              |
-| INCLUSION_STOPPED           |            |           | Include Mode Stopped              |
-| INCLUSION_FAILED            |            | &#10003;  | Include Failed                    |
-| EXCLUSION_STARTED           |            |           | Exclude Mode Started              |
-| EXCLUSION_STOPPED           |            |           | Exclude Mode Stopped              |
-| EXCLUSION_FAILED            |            | &#10003;  | Exclude Failed                    |
-| NODE_HEAL_STARTED           | &#10003;   |           | Started Healing A Node            |
-| NODE_HEAL_FINISHED          | &#10003;   | &#10003;  | Finished Healing A Node           |
-| NETWORK_HEAL_DONE           |            | &#10003;  | Done Healing Network              |
-| NETWORK_HEAL_STARTED        |            |           | Started Healing Network           |
-| NETWORK_HEAL_STOPPED        |            |           | Stopped Healing Network           |
-| CONTROLLER_RESET_COMPLETE   |            |           | The controller was reset          |
-| VALUE_UPDATED               | &#10003;   | &#10003;  | A Value Was Updated               |
-| VALUE_NOTIFICATION          | &#10003;   | &#10003;  | A Value Notification Was Received |
-| NOTIFICATION                | &#10003;   | &#10003;  | A Notification Was Received       |
-| WAKE_UP                     | &#10003;   |           | A Node Has Woken Up               |
-| SLEEP                       | &#10003;   |           | A Node Has Gone To Sleep          |
-| INTERVIEW_COMPLETE          | &#10003;   |           | The node has been interviewed     |
-| INTERVIEW_FAILED            | &#10003;   | &#10003;  | Could not interview node          |
-| INTERVIEW_STARTED           | &#10003;   |           | Node interview started            |
-| NODE_LIST                   |            | &#10003;  | Response to getNodes              | 
-| VALUE_ID_LIST               | &#10003;   | &#10003;  | Response to getDefinedValueIDs    | 
-| GET_VALUE_RESPONSE          | &#10003;   | &#10003;  | Response to getValue              | 
-| GET_VALUE_METADATA_RESPONSE | &#10003;   | &#10003;  | Response to getValueMetadata      | 
-| ASSOCIATION_GROUPS          | &#10003;   | &#10003;  | Response to getAssociations       |  
-| ALL_ASSOCIATION_GROUPS      | &#10003;   | &#10003;  | Response to getAllAssociations    |  
-| ASSOCIATIONS                | &#10003;   | &#10003;  | Response to getAssociations       |  
-| ALL_ASSOCIATIONS            | &#10003;   | &#10003;  | Response to getAllAssociations    |  
-| ASSOCIATIONS_ADDED          | &#10003;   |           | Associations Were Added           |  
-| ASSOCIATIONS_REMOVED        | &#10003;   |           | Associations Were Removed         |  
-| ALL_ASSOCIATIONS_REMOVED    | &#10003;   |           | All Associations Were Removed     |  
-| VALUE_DB                    |            | &#10003;  | Response to getValueDB            |  
-| NODE_NEIGHBORS              | &#10003;   | &#10003;  | Response to getNodeNeighbors      |  
-| NODE_KEEP_AWAKE             | &#10003;   | &#10003;  | Response to keepNodeAwake         |  
-| CURRENT_RF_REGION           |            | &#10003;  | Response to getRFRegion           |  
-| RF_REGION_SET               |            | &#10003;  | Response to setRFRegion           |  
-| RF_STATUS                   |            | &#10003;  | Response to toggleRF              |  
-| FIRMWARE_UPDATE_COMPLETE    | &#10003;   | &#10003;  | Firmware Update finished          |  
-| FIRMWARE_UPDATE_STARTED     | &#10003;   | &#10003;  | Firmware Update Started           |  
-| FIRMWARE_UPDATE_ABORTED     | &#10003;   |           | Firmware Update Aborted           |  
-| NODE_STATISTICS             |            | &#10003;  | Response to getNodeStatistics     |  
-| CONTROLER_STATISTICS        |            | &#10003;  | Response to getControllerStatistics |  
+|event	|node	|object	|Meaning|
+| --------------------------- | ---------- | --------- | --------------------------------- | 
+|ALL_ASSOCIATION_GROUPS	|✓	|✓	|Response to getAllAssociations|
+|ALL_ASSOCIATIONS	|✓	|✓	|Response to getAllAssociations|
+|ALL_ASSOCIATIONS_REMOVED	|✓	|	|All Associations Were Removed|
+|ALL_NODES_READY	|	|✓	|Zwave JS sent "all nodes ready" status|
+|ASSOCIATION_GROUPS	|✓	|✓	|Response to getAssociations|
+|ASSOCIATIONS	|✓	|✓	|Response to getAssociations|
+|ASSOCIATIONS_ADDED	|✓	|	|Associations Were Added|
+|ASSOCIATIONS_REMOVED	|✓	|	|Associations Were Removed|
+|CONTROLER_STATISTICS	|	|✓	|Response to getControllerStatistics|
+|CONTROLLER_RESET_COMPLETE	|	|	|The controller was reset|
+|CURRENT_RF_REGION	|	|✓	|Response to getRFRegion|
+|EXCLUSION_FAILED	|	|✓	|Exclude Failed|
+|EXCLUSION_STARTED	|	|	|Exclude Mode Started|
+|EXCLUSION_STOPPED	|	|	|Exclude Mode Stopped|
+|FIRMWARE_UPDATE_ABORTED	|✓	|	|Firmware Update Aborted|
+|FIRMWARE_UPDATE_COMPLETE	|✓	|✓	|Firmware Update finished|
+|FIRMWARE_UPDATE_STARTED	|✓	|✓	|Firmware Update Started|
+|GET_VALUE_METADATA_RESPONSE	|✓	|✓	|Response to getValueMetadata|
+|GET_VALUE_RESPONSE	|✓	|✓	|Response to getValue|
+|INCLUSION_FAILED	|	|✓	|Include Failed|
+|INCLUSION_STARTED	|	|✓	|Include Mode Started|
+|INCLUSION_STOPPED	|	|	|Include Mode Stopped|
+|INTERVIEW_COMPLETE	|✓	|	|The node has been interviewed|
+|INTERVIEW_FAILED	|✓	|✓	|Could not interview node|
+|INTERVIEW_STARTED	|✓	|	|Node interview started|
+|NETWORK_HEAL_DONE	|	|✓	|Done Healing Network|
+|NETWORK_HEAL_STARTED	|	|	|Started Healing Network|
+|NETWORK_HEAL_STOPPED	|	|	|Stopped Healing Network|
+|NODE_ADDED	|✓	|	|A Node Was Added|
+|NODE_HEAL_FINISHED	|✓	|✓	|Finished Healing A Node|
+|NODE_HEAL_STARTED	|✓	|	|Started Healing A Node|
+|NODE_KEEP_AWAKE	|✓	|✓	|Response to keepNodeAwake|
+|NODE_LIST	|	|✓	|Response to getNodes|
+|NODE_LOCATION_SET	|✓	|	|Node location was set|
+|NODE_NAME_SET	|✓	|	|Node name was set|
+|NODE_NEIGHBORS	|✓	|✓	|Response to getNodeNeighbors|
+|NODE_REMOVED	|✓	|	|A Node Was Removed|
+|NODE_STATISTICS	|	|✓	|Response to getNodeStatistics|
+|NOTIFICATION	|✓	|✓	|A Notification Was Received|
+|RF_REGION_SET	|	|✓	|Response to setRFRegion|
+|RF_STATUS	|	|✓	|Response to toggleRF|
+|SLEEP	|✓	|	|A Node Has Gone To Sleep|
+|VALUE_DB	|	|✓	|Response to getValueDB|
+|VALUE_ID_LIST	|✓	|✓	|Response to getDefinedValueIDs|
+|VALUE_NOTIFICATION	|✓	|✓	|A Value Notification Was Received|
+|VALUE_UPDATED	|✓	|✓	|A Value Was Updated|
+|WAKE_UP	|✓	|	|A Node Has Woken Up|
 
 ## Outgoing Messages (messages from Node-RED sent to Z-wave)
 
