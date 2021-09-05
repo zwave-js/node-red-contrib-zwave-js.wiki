@@ -32,7 +32,7 @@ See the event table below, for all possible events:
 |ALL_ASSOCIATION_GROUPS	|✓	|✓	|Response to getAllAssociations|
 |ALL_ASSOCIATIONS	|✓	|✓	|Response to getAllAssociations|
 |ALL_ASSOCIATIONS_REMOVED	|✓	|	|All Associations Were Removed|
-|ALL_NODES_READY	|	|✓	|Zwave JS sent "all nodes ready" status|
+|ALL_NODES_READY	|	|	|Zwave JS sent "all nodes ready" status|
 |ASSOCIATION_GROUPS	|✓	|✓	|Response to getAssociations|
 |ASSOCIATIONS	|✓	|✓	|Response to getAssociations|
 |ASSOCIATIONS_ADDED	|✓	|	|Associations Were Added|
