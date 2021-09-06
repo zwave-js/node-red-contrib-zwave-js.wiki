@@ -14,7 +14,7 @@ Note: Only 1 copy of this node, can be deployed.
 
 
 ## ZWave-Device
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/DeviceNode.PNG)  
 The Swiss army knife!
 
 This node, works in conjunction with the `zwave-js` node above, so ensure it is in a deployed state.  
