@@ -44,17 +44,17 @@ See the event table below, for all possible events:
 |EXCLUSION_STARTED	|	|	|Exclude Mode Started|
 |EXCLUSION_STOPPED	|	|	|Exclude Mode Stopped|
 |FIRMWARE_UPDATE_ABORTED	|✓	|	|Firmware Update Aborted|
-|FIRMWARE_UPDATE_COMPLETE	|✓	|✓	|Firmware Update finished|
+|FIRMWARE_UPDATE_FINISHED	|✓	|✓	|Firmware Update finished|
 |FIRMWARE_UPDATE_STARTED	|✓	|✓	|Firmware Update Started|
 |GET_VALUE_METADATA_RESPONSE	|✓	|✓	|Response to getValueMetadata|
 |GET_VALUE_RESPONSE	|✓	|✓	|Response to getValue|
+|HEAL_NETWORK_DONE	|	|✓	|Done Healing Network|
 |INCLUSION_FAILED	|	|✓	|Include Failed|
 |INCLUSION_STARTED	|	|✓	|Include Mode Started|
 |INCLUSION_STOPPED	|	|	|Include Mode Stopped|
-|INTERVIEW_COMPLETE	|✓	|	|The node has been interviewed|
+|INTERVIEW_COMPLETED	|✓	|	|The node has been interviewed|
 |INTERVIEW_FAILED	|✓	|✓	|Could not interview node|
 |INTERVIEW_STARTED	|✓	|	|Node interview started|
-|NETWORK_HEAL_DONE	|	|✓	|Done Healing Network|
 |NETWORK_HEAL_STARTED	|	|	|Started Healing Network|
 |NETWORK_HEAL_STOPPED	|	|	|Stopped Healing Network|
 |NODE_ADDED	|✓	|	|A Node Was Added|
