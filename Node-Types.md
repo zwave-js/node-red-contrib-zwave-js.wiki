@@ -1,39 +1,43 @@
-There are 3 Node Types, that gets installed. `zwave-js`, `zwave-device` and `event-filter`
+There are 3 node types, that get installed with this contrib: `zwave-js`, `zwave-device` and `event-filter`
 
 Lets begin with the most important.
 
 ## ZWave-JS
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/ControllerNode.PNG)  
-This is the main Node, it is the node that is responsible for everything,  and also serves as  
+This is the main node, it is the node that is responsible for everything, and also serves as  
 the configuration for your USB Z-Wave radio.  
 
-The main node, can both send and receive commands to/from all your devices, it also supports all commands.  
+The main node, can both send and receive commands to/from all your devices. It accepts all commands (controller or device, using any API).  
 
-To configure it, double click the node, when it is in your flow, and provide at least, your USB serial port address/name.  
-Note: Only 1 copy of this node, can be deployed.
+To configure it, drag the node to your flow, double click, and choose (at least) your USB serial port address/name.
+Note: Only 1 copy of this node can be deployed.
 
+More information about the controller node and it's configuration is available [here](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Controller-Node-Setup)
 
 ## ZWave-Device
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/DeviceNode.PNG)  
 The Swiss army knife!
 
-This node, works in conjunction with the `zwave-js` node above, so ensure it is in a deployed state.  
+This node works in conjunction with the `zwave-js` node above, be sure to have the controller running before adding device nodes.
+
 This node is extremely flexible, it can:
 
- - Work with 1 device, or many.
- - be used in a Subflow with variable support
- - Set up to use Multicast (for supported devices)
- - Be configured as a Send, Receive or 2 way node in your flow
- - Multiple copies can be used across different flows/subflows
+ - work with 1 device or many
+ - can be used in a Subflow with environment variable support
+ - can use Z-Wave Multicast (for supported devices)
+ - be configured as a Send, Receive, or 2-way node in your flow
+ - be used as many times as you like across your flows/subflows
 
-One thing to note: It only supports device specific commands i.e `ValueAPI` or `CCAPI` (we will touch on that later).  
-Like the main node, double click it, to configure it.
+Like the main node, double click it to configure.
+
+Note: `zwave-device` only supports device specific commands - either [CC API](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/CC-API) or [Value API](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Value-API).  
 
 ## Event-Filter
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
 A much much bigger Swiss army knife
 
-This node allows advanced filtration of the various value events, a node may send,  
-it further allows filtering the type of data that was updated i.e. a Motion Event, Air Temp changes, Door Sensors and so on.
+This node allows advanced filtration of the various value events that a node may send. It further allows filtering the type of data that was updated i.e. a Motion Event, Air Temp changes, Door Sensors, etc.
 
-The UI panel on the right - can be used to provide the filter values, removing the need to write them your self, but of course, you can do so if you prefer.
+The UI panel on the right - can be used to provide the filter values, removing the need to write them yourself, but of course you can use manual entries if you prefer.
+
+Everything we know about the `event-filter` node is available [at this wiki page](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Event-Filter-Node)
