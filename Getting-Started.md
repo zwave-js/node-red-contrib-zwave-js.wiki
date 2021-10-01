@@ -3,8 +3,8 @@ So! you have taken the bate. Lets turn you into a pro with **node-red-contrib-zw
 ## Before you begin
 Please ensure your system meets or exceeds these requirements:
 
- - Node JS Version >= v12.22.2
- - Node Red Version >= 1.3.3
+ - Node.js Version >= v12.22.2
+ - Node-RED Version >= 1.3.3
 
 Host specific requirements:
 
@@ -23,8 +23,8 @@ Host specific requirements:
    - Set NPM Visual Studio version `npm config set msvs_version 20##`
 
 ## Installing
-Installing the node, is no different to installing other node-red modules - just use the palette manager.  
-The install process might take a minute or 2, as it will build some native NodeJS Modules (the serialports package).  
+Installing the node, is no different to installing other Node-RED modules - just use the palette manager.  
+The install process might take a minute or 2, as it will build some native Node.js Modules (the serialports package).  
 
 If you prefer to use the command line, see below.
 
@@ -32,14 +32,14 @@ If you prefer to use the command line, see below.
 Navigate to the `.node-red` directory and run the normal npm routines.
  - `cd /home/pi/.node-red`
  - `npm install node-red-contrib-zwave-js@latest`
- - Restart node-red
+ - Restart Node-RED
 
 ## Home Assistant Users
 Note! This module is not designed for (and will not work) with the Z-Wave JS driver in Home Assistant.  
 If, however, you use HA and still want to use this node inside the Node-RED plugin... continuing reading.
 
   - Do not attempt to install this node, via the palette manager - it will likely not install some serial port stuff
-  - Edit the Node Red add-on configuration as below (specifically  **system_packages** and **npm_packages**)
+  - Edit the Node-RED add-on configuration as below (specifically  **system_packages** and **npm_packages**)
   - Restart the add-on (Node-RED) and you should be ready to go
 
 ```yaml
