@@ -1,4 +1,4 @@
-So! you have taken the bate. Lets turn you into a pro with **node-red-contrib-zwave-js**
+So! you have taken the bait. Lets turn you into a pro with **node-red-contrib-zwave-js**
 
 ## Before you begin
 Please ensure your system meets or exceeds these requirements:
