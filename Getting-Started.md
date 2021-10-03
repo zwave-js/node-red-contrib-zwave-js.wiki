@@ -6,11 +6,13 @@ Please ensure your system meets or exceeds these requirements:
  - Node.js Version >= v12.22.2
  - Node-RED Version >= 1.3.3
 
-**node-red-contrib-zwave-js** employs the **serialport** package, and during the installation,  
+**node-red-contrib-zwave-js** employs the nodejs **serialport** package, and during the installation,  
 it will attempt to pulldown a pre-build of that package for your host (it uses native NodeJS Modules).  
 
 If a pre-build is not available, it will attempt to compile one for you, therefore, you may need to ensure  
 your system has the following (if a pre-build is not available)
+
+of course, if you know a pre-build is available, the requirements below do not apply.
 
 Host specific requirements:
 
