@@ -1,4 +1,4 @@
-There are 3 node types which are installed with this contrib: `zwave-js`, `zwave-device` and `event-filter`
+There are 4 node types which are installed with this contrib: `zwave-js`, `zwave-device`, `event-filter` and `cmd-factory`
 
 ## ZWave-JS
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/ControllerNode.PNG)  
@@ -36,3 +36,14 @@ This node allows advanced filtration of the various value events that a node may
 The UI panel on the right - can be used to provide the filter values, removing the need to write them yourself, but of course you can use manual entries if you prefer.
 
 Everything we know about the `event-filter` node is available [at this wiki page](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Event-Filter-Node)
+
+## CMD-Factory
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
+The 'Create it for me' node
+
+There are a few points to note with this node.
+
+ - Uses the CCAPI - so is the raw commands
+ - Does not involve cached data (so any GET type of request) expects the device to be awake (else it will be delayed)
+ - Does not use ValueIDs - it's the raw command
+
