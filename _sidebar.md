@@ -8,6 +8,7 @@
 * [Z-Wave JS](node-types#ZWave-JS)
 * [Z-Wave Device](node-types#ZWave-Device)
 * [Event Filter](node-types#Event-Filter)
+* [CMD Factory](node-types#CMD-Factory)
 
 ## [User Interface Tab](User-Interface)
 
