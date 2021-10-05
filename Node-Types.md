@@ -41,9 +41,5 @@ Everything we know about the `event-filter` node is available [at this wiki page
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
 The 'Create it for me' node
 
-There are a few points to note with this node.
-
- - Uses the CCAPI - so is the raw commands
- - Does not involve cached data (so any GET type of request) expects the device to be awake (else it will be delayed)
- - Does not use ValueIDs - it's the raw command
+If you're a new user, we recommend playing with this, not only just to make it easy to control your devices, but it allows you to you see the commands that are being sent, so when/if you want to write them yourself, you know the format.
 
