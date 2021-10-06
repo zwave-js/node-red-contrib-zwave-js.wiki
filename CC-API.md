@@ -95,6 +95,8 @@ Whilst you can provide properties to override this query, such as an `endpoint`,
 Some of the CC's use enums for their values, an example is the User Code CC.
 When creating a new user, you specify the user status, and Z-Wave JS makes it easy to do so, using an Enum as below.
 
+NOTE: Specifying the Enum to reference, may not be necessary - We have added the ability never the less.
+
 ```typescript
 export enum UserIDStatus {
     Available = 0x00,
