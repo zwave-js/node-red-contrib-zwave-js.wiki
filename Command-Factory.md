@@ -12,7 +12,7 @@ Please choose the `CC` which you would like to control (see the UI on your devic
 
 `Await Result (Get)` Some CC **Get** type methods, do not return a value, via an event mechanism, we therefore need to wait for the value as part of the command, instead of depending on an event.
 
-`Force Update` causes a poll on the property contained in this object (it must evaluate to a partial ValueID). This is needed if your target device does not acknowledged a recently updated value.
+`Force Update` causes a poll on the property contained in this object (it must evaluate to a partial ValueID). This is needed if your target device does not acknowledge a recently updated value.
 
 ### ValueAPI Command Settings (ValueAPI)
 
