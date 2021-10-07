@@ -10,9 +10,9 @@ Generally it is recommended to use the `CCAPI` option, as it is simpler to put t
 
 Please choose the `CC` which you would like to control (see the UI on your device to learn which it supports). Choose the `Method` which corresponds to the message you are wanting to send.
 
-`Await Result (Get)` should be checked when you are polling the Z-Wave device for it's current state.
+`Await Result (Get)` Some CC **Get** type methods, do not return a value, via an event mechanism, we therefore need to wait for the value as part of the command, instead of depending on an event.
 
-If the JSONata expression in `Force Update` evaluates to anything but `undefined` then the Z-Wave JS library will poll the device for a current status after the command has been sent. Use this option if you have a device which seems to ignore your CCAPI messages.
+`Force Update` causes a poll on the property contained in this object (it must evaluate to a partial ValueID). This is needed if your target device does not acknowledged a recently updated value.
 
 **Command Parameters**
 
