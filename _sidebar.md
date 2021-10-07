@@ -6,12 +6,13 @@
 
 ## [Node Types](node-types)
 * [Z-Wave JS](node-types#ZWave-JS)
+   * [Further Reading](Controller-Node-Setup)
 * [Z-Wave Device](node-types#ZWave-Device)
-   * [More](Z-Wave-Device-Node)
+   * [Further Reading](Z-Wave-Device-Node)
 * [Event Filter](node-types#Event-Filter)
-   * [More](Event-Filter-Node)
+   * [Further Reading](Event-Filter-Node)
 * [CMD Factory](node-types#CMD-Factory)
-   * [More](Command-Factory)
+   * [Further Reading](Command-Factory)
 
 ## [User Interface Tab](User-Interface)
 
