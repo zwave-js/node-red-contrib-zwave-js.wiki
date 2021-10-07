@@ -14,6 +14,11 @@ Please choose the `CC` which you would like to control (see the UI on your devic
 
 `Force Update` causes a poll on the property contained in this object (it must evaluate to a partial ValueID). This is needed if your target device does not acknowledged a recently updated value.
 
+### ValueAPI Command Settings (ValueAPI)
+
+Please choose the `Method` which you would like to use, either setting a value or retrieving a value.
+`ValueID` should evaluate to a valid Value ID. Value ID's can be viewed by double clicking a value title in the UI.
+
 **Command Parameters**
 
 `Node` - this field should evaluate to an integer which will determine to which node the output message is sent. This may evaluate to `undefined` if you are sending to a device node set to `Specific Node`, `Multicast`, or `Multiple Nodes`.
