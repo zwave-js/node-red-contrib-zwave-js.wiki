@@ -16,7 +16,7 @@ Please choose the `CC` which you would like to control (see the UI on your devic
 
 ### ValueAPI Command Settings (ValueAPI)
 
-Please choose the `Method` which you would like to use, either setting a value or retrieving a value.
+Please choose the `Method` which you would like to use, either setting a value or retrieving a value.  
 `ValueID` should evaluate to a valid Value ID. Value ID's can be viewed by double clicking a value title in the UI.
 
 **Command Parameters**
