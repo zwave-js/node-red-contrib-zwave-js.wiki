@@ -6,7 +6,7 @@ The node can formulate messages to a Z-Wave device using either [Value API](http
 
 Generally it is recommended to use the `CCAPI` option, as it is simpler to put together the commands.
 
-**Command Class** 
+### Command Class (CCAPI) 
 
 Please choose the `CC` which you would like to control (see the UI on your device to learn which it supports). Choose the `Method` which corresponds to the message you are wanting to send.
 
