@@ -47,7 +47,7 @@ It is *highly recommended* to form Input messages using the **cmd-factory** node
 
 The input to this node is expected to be a `msg.payload` object containing a Z-Wave command. The device node can receive commands for the configured device(s) **Devices** on your Z-Wave network, as determined by the **Node ID(s)** field.
 
-The format of each `msg.payload` object is dependant on which API is being used. The device node will accept any command from either [Value API]() or [CC API]() available. Follow the links below for more details on the proper formatting and message options for each API.
+The format of each `msg.payload` object is dependant on which API is being used. The device node will accept any command from either [Value API](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Value-API) or [CC API](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/CC-API). Follow the links for more details on the proper formatting and message options for each API.
 
 ### Output Messages
 
