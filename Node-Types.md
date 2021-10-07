@@ -41,8 +41,7 @@ Everything we know about the `event-filter` node is available [at this wiki page
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
 The 'Create it for me' node
 
-This node takes various pieces of information, and produces a valid zwave-js command out of it.  
-it uses [JSONata](https://jsonata.org) expressions - so is extremely powerful!
+This node takes various pieces of information, and produces a valid zwave-js command out of it. This node uses [JSONata](https://jsonata.org) expressions - so is extremely powerful!
 
 If you're a new user, we recommend playing with this right away, not only to make it easy to control your devices, but it allows you to see the commands that are being sent, so when/if you want to write them yourself later, you know the format.
 
