@@ -4,7 +4,7 @@ This node works in conjuction with the main Z-Wave JS Controller node. It is use
 
 The **Mode** will determine which Z-Wave device(s) this node will communicate with. See below for more information.
 
-The **Data Mode** will determine if the node will send, receive, or both. 
+The **Network Mode** will determine if the node will send, receive, or both. 
 
 `Send` mode will send messages *from* Node-RED *to* the Z-Wave device(s).
 
