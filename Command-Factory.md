@@ -19,10 +19,14 @@ Please choose the `CC` which you would like to control (see the UI on your devic
 Please choose the `Method` which you would like to use, either setting a value or retrieving a value.  
 `ValueID` should evaluate to a valid Value ID. Value ID's can be viewed by double clicking a value title in the UI.
 
-**Command Parameters**
+### Command Parameters
 
 `Node` - this field should evaluate to an integer which will determine to which node the output message is sent. This may evaluate to `undefined` if you are sending to a device node set to `Specific Node`, `Multicast`, or `Multiple Nodes`.
 
 `Endpoint` - this field should evaluate to an integer which matches your device endpoint.
 
-`Params` - this field should evaluate to an array containing the parameters for your selected `Method` under **Command Class**. Click the link "View Parameter Definition" for details on how the specific Params array should be formatted for this message.
+`Params` (CCAPI) - this field should evaluate to an array containing the parameters for your selected `Method` under **Command Class**. Click the link "View Parameter Definition" for details on how the specific Params array should be formatted for this message.
+
+`Set Options` (ValueAPI) - this value should evaluate to an object specifying  parameters around your **Set** operation, i.e setting a duration for a brightness change being one example.
+
+`Value` (ValueAPI) - this field should evaluate to the value you are providing. It is only required for the **Set** method
