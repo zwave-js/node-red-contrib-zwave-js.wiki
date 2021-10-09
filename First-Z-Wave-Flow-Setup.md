@@ -53,7 +53,9 @@ Node ID(s):   <choose your device from the drop-down>
 
 The `event-filter` node is used to filter and sort the various messages which may be set by a Z-Wave device. The `zwave-device` node will send *all* messages from the device, but if you are setting up an on/off switch you probably do not care what the devices LED indicator light settings are... This example is for a "Binary Switch".
 
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/dev/resources/EventFilter.gif) 
+```
+Animation GIF
+```
 
 1. Add the `event-filter` to your flow and double click to edit it
 2. Click "Add Filter Set" to insert your first filter
