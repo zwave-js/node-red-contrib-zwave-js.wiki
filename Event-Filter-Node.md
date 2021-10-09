@@ -12,7 +12,7 @@ Inputs are unfiltered Z-Wave messages. The filter settings are used to decide if
 
 **Name** - is a name for your filter. The output pin will match this name, and will be included in the output as `msg.filter.name`.
 
-**ValueIDs** - can include zero or more Value IDs for this filter set. Value IDs may be added using the UI or manually. See our [event filter](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Event-Filter-Node) wiki page for more details.
+**ValueIDs** - can include zero or more Value IDs for this filter set. Value IDs may be added using the UI or manually.
 
 **Strict** - if checked it will require the `Endpoint` property of the Input message to match the selected ValueIDs.
 
