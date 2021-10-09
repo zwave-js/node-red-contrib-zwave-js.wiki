@@ -3,6 +3,7 @@
 * [Installing](getting-started#installing)
   * [From Command Line](getting-started#installing-from-command-line)
   * [Home Assistant Users](getting-started#home-assistant-users)
+* [Getting Started Flow](getting-started#before-you-begin)
 
 ## [Node Types](node-types)
 * [Z-Wave JS](node-types#ZWave-JS)
