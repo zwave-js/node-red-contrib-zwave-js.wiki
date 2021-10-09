@@ -57,6 +57,8 @@ The `event-filter` node is used to filter and sort the various messages which ma
 Animation GIF
 ```
 
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/dev/resources/INTRO_EventFilter.gif)  
+
 1. Add the `event-filter` to your flow and double click to edit it
 2. Click "Add Filter Set" to insert your first filter
 3. Select the newly added filter set and give it a name
