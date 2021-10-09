@@ -62,3 +62,6 @@ npm_packages:
   - serialport
   - node-red-contrib-zwave-js
 ```
+
+## Now what?
+Either follow the wiki down or click [Here](First-Z-Wave-Flow-Setup) to obtain an example.
