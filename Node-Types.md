@@ -38,7 +38,7 @@ The UI panel on the right - can be used to provide the filter values, removing t
 Everything we know about the `event-filter` node is available [at this wiki page](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Event-Filter-Node)
 
 ## CMD-Factory
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/Factory.PNG.PNG)  
 The 'Create it for me' node
 
 This node takes various pieces of information, and produces a valid zwave-js command out of it. This node uses [JSONata](https://jsonata.org) expressions - so is extremely powerful!
