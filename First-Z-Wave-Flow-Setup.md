@@ -66,17 +66,13 @@ The final step is to create a command which is sent *to* your Z-Wave device. The
 
 For this example, we will simply be sending a `msg.payload` containing either `true` or `false` into the `cmd-factory` node. The JSONata expression for the "Params" field will insert the `true` or `false` into the proper array format for the Binary Switch command class. Set up your node as shown here and you should be ready to test! 
 
-```
-screenshot Command Factory 
-```
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/INTRO_CommandFactory.png) 
 
 ### 6. Copyable flow
 
 Everything (except the controller) we discussed above is available here as a quick copy-paste flow for you to test. The controller is not included because it should only be added one time. After importing this flow you will need to point the node titled "Binary Switch device" to the device you'd like to test, it probably won't match `Node=24` like I'm using.
 
-```
-screenshot of the flow
-```
+
 
 ```json
 [{"id":"2661a846e7176226","type":"zwave-device","z":"4c708fa6.65fbd","name":"Binary Switch device","filteredNodeId":"24","multicast":false,"datamode":"Send/Receive","messagesPerMS":1,"messageInterval":250,"isolated":false,"outputs":1,"inputs":1,"x":400,"y":1480,"wires":[["e8af12028d20af28"]]},{"id":"e8af12028d20af28","type":"event-filter","z":"4c708fa6.65fbd","name":"Binary Switch","filters":[{"index":0,"name":"Binary Switch","valueIds":[{"commandClassName":"Binary Switch","commandClass":37,"endpoint":0,"property":"currentValue","propertyName":"currentValue"}],"events":["VALUE_UPDATED"],"strict":false,"id":"19584"}],"outputs":1,"changeDate":"2021-10-09T17:37:06.286Z","x":460,"y":1540,"wires":[["455c1001496420c1"]]},{"id":"455c1001496420c1","type":"debug","z":"4c708fa6.65fbd","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","statusVal":"","statusType":"auto","x":670,"y":1540,"wires":[]},{"id":"63f2b07f0fab34c1","type":"cmd-factory","z":"4c708fa6.65fbd","name":"ZWave CMD Factory","node":"","endpoint":"0","cc":"Binary Switch","method":"set","params":"[payload]","noEvent":false,"forceUpdate":"","api":"CCAPI","vapiMode":"setValue","vapiValue":"payload","vapiValueId":"valueId","vapiOptions":"options","x":360,"y":1420,"wires":[["2661a846e7176226"]]},{"id":"73582fc733c3efe7","type":"inject","z":"4c708fa6.65fbd","name":"","props":[{"p":"payload"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"true","payloadType":"bool","x":150,"y":1400,"wires":[["63f2b07f0fab34c1"]]},{"id":"776da38994171399","type":"inject","z":"4c708fa6.65fbd","name":"","props":[{"p":"payload"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"false","payloadType":"bool","x":150,"y":1440,"wires":[["63f2b07f0fab34c1"]]}]
