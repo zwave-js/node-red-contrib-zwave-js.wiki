@@ -9,7 +9,8 @@ Values received from this API, are from a cache, and not directly from the devic
 Of course the cache itself, is updated as and when Z-Wave devices send updates.
 
 ## getDefinedValueIDs
-Get the list of ValueIDs for a Node
+Get the list of ValueIDs for a Node.  
+Note: The Value IDs them self, are not actually numerical values, they are objects, but are referred to as an ID.
 ```javascript
 let Message = {
     payload: {
@@ -21,7 +22,8 @@ let Message = {
 return Message
 ```
 ## getValueMetadata
-Get the metadata/structure of a Value
+Get the metadata/structure of a Value.  
+Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
     payload: {
@@ -34,7 +36,8 @@ let Message = {
 return Message
 ```
 ## setValue
-Sets a Value
+Sets a Value.  
+Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
     payload: {
@@ -47,7 +50,8 @@ let Message = {
 return Message
 ```
 ## setValue (With options)
-Sets a Value, whilst adding some behavioural properties to it
+Sets a Value, whilst adding some behavioural properties to it.  
+Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Options = {
     transitionDuration:"1m10s", // Multilevel Switch
@@ -64,7 +68,8 @@ let Message = {
 return Message
 ```
 ## getValue
-Obtains a Value
+Obtains a Value.  
+Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
     payload: {
@@ -77,7 +82,8 @@ let Message = {
 return Message
 ```
 ## pollValue
-Poll the device, causing a Cached Value to be updated.
+Poll the device, causing a Cached Value to be updated.  
+Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
     payload: {
