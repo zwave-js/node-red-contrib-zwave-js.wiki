@@ -13,10 +13,10 @@ Get the list of ValueIDs for a Node.
 Note: The Value IDs them self, are not actually numerical values, they are objects, but are referred to as an ID.
 ```javascript
 let Message = {
-    payload: {
-        mode: "ValueAPI",
-        node: 2,
-        method: "getDefinedValueIDs",
+    "payload": {
+        "mode": "ValueAPI",
+        "node": 2,
+        "method": "getDefinedValueIDs",
     }
 }
 return Message
@@ -26,11 +26,11 @@ Get the metadata/structure of a Value.
 Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
-    payload: {
-        mode: "ValueAPI",
-        node: 2,
-        method: "getValueMetadata",
-        params: [<ValueID>]
+    "payload": {
+        "mode": "ValueAPI",
+        "node": 2,
+        "method": "getValueMetadata",
+        "params": [<ValueID>]
     }
 }
 return Message
@@ -40,11 +40,11 @@ Sets a Value.
 Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
-    payload: {
-        mode: "ValueAPI",
-        node: 2,
-        method: "setValue",
-        params: [<ValueID>,<Value>]
+    "payload": {
+        "mode": "ValueAPI",
+        "node": 2,
+        "method": "setValue",
+        "params": [<ValueID>,<Value>]
     }
 }
 return Message
@@ -58,11 +58,11 @@ let Options = {
     volume: 30 // Sound Switch
 }
 let Message = {
-    payload: {
-        mode: "ValueAPI",
-        node: 2,
-        method: "setValue",
-        params: [<ValueID>,<Value>,Options]
+    "payload": {
+        "mode": "ValueAPI",
+        "node": 2,
+        "method": "setValue",
+        "params": [<ValueID>,<Value>,Options]
     }
 }
 return Message
@@ -72,11 +72,11 @@ Obtains a Value.
 Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
-    payload: {
-        mode: "ValueAPI",
-        node: 2,
-        method: "getValue",
-        params: [<ValueID>]
+    "payload": {
+        "mode": "ValueAPI",
+        "node": 2,
+        "method": "getValue",
+        "params": [<ValueID>]
     }
 }
 return Message
@@ -86,11 +86,11 @@ Poll the device, causing a Cached Value to be updated.
 Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
-    payload: {
-        mode: "ValueAPI",
-        node: 2,
-        method: "pollValue",
-        params: [<ValueID>]
+    "payload": {
+        "mode": "ValueAPI",
+        "node": 2,
+        "method": "pollValue",
+        "params": [<ValueID>]
     }
 }
 return Message
