@@ -13,7 +13,7 @@ The event messages coming "out" of a z-wave node will have the following shape.
     "node": 10,
     "event": "SOME_EVENT",
     "object": {},
-    "timestamp": "23-12-2020T12:23:23+000",
+    "timestamp": 1637014660258,
   }
 }
 ```
