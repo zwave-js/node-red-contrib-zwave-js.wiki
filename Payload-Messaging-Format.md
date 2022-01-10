@@ -48,6 +48,7 @@ See the event table below, for all possible events:
 |FIRMWARE_UPDATE_STARTED	|✓	|✓	|Firmware Update Started|
 |GET_VALUE_METADATA_RESPONSE	|✓	|✓	|Response to getValueMetadata|
 |GET_VALUE_RESPONSE	|✓	|✓	|Response to getValue|
+|HEALTH_CHECK_RESULT    |       |✓      |Node Health Check Result|  
 |HEAL_NETWORK_DONE	|	|✓	|Done Healing Network|
 |INCLUSION_FAILED	|	|✓	|Include Failed|
 |INCLUSION_STARTED	|	|✓	|Include Mode Started|
