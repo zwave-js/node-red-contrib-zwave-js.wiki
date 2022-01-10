@@ -37,3 +37,32 @@ let Message = {
 }
 return Message
 ```
+
+## checkLifelineHealth
+Executes a Network Health Check on the specified node.  
+NOTE: This should not be done whilst large amounts of traffic is flowing through the network, as the result may be skewed.  
+Also note, this may take up to 1-2 minutes to complete.
+```javascript
+let Message = {
+    payload: {
+        mode: "DriverAPI",
+        method: "checkLifelineHealth",
+        params: [<NodeID>, rounds] /* rounds is optional. Default = 5 */
+    }
+}
+return Message
+```
+
+This will return an object that has the following meanings (after it completes):
+
+| object | Meaning |
+|--------|---------|
+| routeChanges | How many times at least one new route was needed. Lower = better, ideally 0. |
+| latency | The maximum time it took to send a ping to the node. Lower = better, ideally 10 ms. |
+| numNeighbors | How many routing neighbors this node has. Higher = better, ideally > 2.|
+| failedPingsNode | How many pings were not ACKed by the node. Lower = better, ideally 0. |
+| minPowerlevel | The minimum powerlevel where all pings from the node were ACKed by the controller. Higher = better, ideally -6dBm or more|
+| snrMargin | An estimation of the Signal-to-Noise Ratio Margin in dBm|
+| rating | The health rating expressed as a number from 0 (not working at all) to 10 (perfect connectivity).|
+
+The health rating is computed similar to Silabs' PC Controller IMA tool where 10 means perfect and 0 means not working at all. 
