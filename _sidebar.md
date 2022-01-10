@@ -54,7 +54,7 @@
 * [getValueDB](Driver-API#getValueDB)
 * [getControllerStatistics](Driver-API#getControllerStatistics)
 * [getNodeStatistics](Driver-API#getNodeStatistics)
-* [checklifelinehealth](Driver-API#checklifelinehealth)
+* [checkLifelineHealth](Driver-API#checklifelinehealth)
 
 
 ## [CC API](CC-API)
