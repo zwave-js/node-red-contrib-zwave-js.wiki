@@ -39,9 +39,11 @@ return Message
 ```
 
 ## checkLifelineHealth
-Executes a Network Health Check on the specified node.  
+
+Checks the health of the connection between the controller and this node and returns the results. The test is done in multiple rounds (1...10, default: 5), which can be configured using the second parameter when called manually. This may take up to 2 minutes to complete, longer if `rounds` is increased above 5.
+
 NOTE: This should not be done whilst large amounts of traffic is flowing through the network, as the result may be skewed.  
-Also note, this may take up to 1-2 minutes to complete.
+
 ```javascript
 let Message = {
     payload: {
