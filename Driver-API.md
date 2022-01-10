@@ -67,4 +67,4 @@ This will return an object that has the following meanings (after it completes):
 | snrMargin | An estimation of the Signal-to-Noise Ratio Margin in dBm|
 | rating | The health rating expressed as a number from 0 (not working at all) to 10 (perfect connectivity).|
 
-The health rating is computed similar to Silabs' PC Controller IMA tool where 10 means perfect and 0 means not working at all. 
+The health rating is computed similar to Silabs' PC Controller IMA tool where 10 means perfect and 0 means not working at all. See full details regarding this health test on [zwave-js docs](https://zwave-js.github.io/node-zwave-js/#/api/node?id=checklifelinehealth).
