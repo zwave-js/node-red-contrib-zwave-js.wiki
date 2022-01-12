@@ -40,7 +40,7 @@ return Message
 
 ## checkLifelineHealth
 
-Checks the health of the connection between the controller and this node and returns the results. The test is done in multiple rounds (1...10, default: 5), which can be configured using the second parameter when called manually. This may take up to 2 minutes to complete, longer if `rounds` is increased above 5.
+Checks the health of the connection between the controller and this node and returns the results. The test is done in multiple rounds (1...10, default: 5), which can be configured using the second parameter when called manually. This can take a few minutes to complete, and will increase the more rounds you specify.
 
 NOTE: This should not be done whilst large amounts of traffic is flowing through the network, as the result may be skewed.  
 
