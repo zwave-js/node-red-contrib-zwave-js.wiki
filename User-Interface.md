@@ -2,6 +2,7 @@ The User Interface tab, allows for a quick, simple, and Intuitive management exp
 it contains Interfaces for:
  - Firmware Updating
  - Network Topology Maps
+ - Network Health Checks
  - Association Management
  - Inclusion/Exclusion/Heal actions
  - Basic Value Editing
