@@ -1,5 +1,5 @@
 The messages you send and receive are of a typical payload.  
-the module only works with a `payload` object, and does employ the use of `topic` or any other `msg` part.
+the module only works with a `payload` object, and does not employ the use of `topic` or any other `msg` part.
 
 ## Incoming Messages (messages from Z-wave into Node-RED)
 
