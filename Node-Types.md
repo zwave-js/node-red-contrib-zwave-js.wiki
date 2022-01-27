@@ -35,7 +35,7 @@ This node allows advanced filtration of the various value events that a node may
 
 It can also be used to split a device into its separate endpoints, i.e A zwave switch with 2 inputs that are served by 2 different endpoints.  
 
-The UI panel on the right - can be used to provide the filter values, removing the need to write them yourself, but of course you can use manual entries if you prefer.
+The UI panel on the right - can be used to provide the filter values, removing the need to write them yourself, but of course you can use manual entries if you prefer, Ex: to split a device up by its endpoints.
 
 Everything we know about the `event-filter` node is available [at this wiki page](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Event-Filter-Node)
 
