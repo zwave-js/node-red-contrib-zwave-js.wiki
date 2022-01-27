@@ -33,6 +33,7 @@ A much much bigger Swiss army knife
 
 This node allows advanced filtration of the various value events that a node may send. It further allows filtering the type of data that was updated i.e. a Motion Event, Air Temp changes, Door Sensors, etc.
 
+It can also be used to split a device into it's separate endpoints, i.e A zwave switch with 2 inputs that are served by 2 different endpoints.  
 The UI panel on the right - can be used to provide the filter values, removing the need to write them yourself, but of course you can use manual entries if you prefer.
 
 Everything we know about the `event-filter` node is available [at this wiki page](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Event-Filter-Node)
