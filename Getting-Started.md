@@ -43,7 +43,7 @@ Navigate to the `.node-red` directory and run the normal npm routines.
  - Restart Node-RED
 
 ## Home Assistant Users
-This module is not designed for Home Assistant. If you have problems using it, remove Home Assistant. 👍 
+This module is for Node RED. 👍 
 
 ## Now what?
 Either follow the wiki down or click [Here](First-Z-Wave-Flow-Setup) to obtain an example flow.
