@@ -4,7 +4,7 @@ So! you have taken the bait. Lets turn you into a pro with **node-red-contrib-zw
 Please ensure your system meets or exceeds these requirements:
 
  - Node.js Version >= v12.22.2
- - Node-RED Version >= 1.3.3
+ - Node-RED Version >= 2.0.0
 
 **node-red-contrib-zwave-js** employs the nodejs **serialport** package, and during the installation,  
 it will attempt to pulldown a pre-build of that package for your host (it uses native NodeJS Modules).  
