@@ -1,7 +1,7 @@
 There are 4 node types which are installed with this contrib: `zwave-js`, `zwave-device`, `event-filter` and `cmd-factory`
 
 ## ZWave-JS
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/ControllerNode.PNG)  
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/ControllerNode.PNG)  
 This is the main node, it is the node that is responsible for everything, and also serves as the configuration for your USB Z-Wave radio.   This node is the **only** place to send or receive commands to/from the controller. The node can send commands to all of your devices. It will receive *all* commands from *all* of your devices. It accepts *all* commands (controller or device, using any API).  
 
 To configure it, drag the node to your flow, double click, and choose (at least) your USB serial port address/name.
@@ -10,7 +10,7 @@ Note: Only 1 copy of this node can be deployed.
 More information about the controller node and it's configuration is available [here](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Controller-Node-Setup)
 
 ## ZWave-Device
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/DeviceNode.PNG)  
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/DeviceNode.PNG)  
 The Swiss army knife!
 
 This node works in conjunction with the `zwave-js` node above, be sure to have the controller running before adding device nodes.
@@ -28,7 +28,7 @@ Like the main node, double click it to configure.
 Note: `zwave-device` only supports device specific commands - either [CC API](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/CC-API) or [Value API](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Value-API).  
 
 ## Event-Filter
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/FilterNode.PNG)  
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/FilterNode.PNG)  
 A much much bigger Swiss army knife
 
 This node allows advanced filtration of the various value events that a node may send. It further allows filtering the type of data that was updated i.e. a Motion Event, Air Temp changes, Door Sensors, etc.
@@ -40,7 +40,7 @@ The UI panel on the right - can be used to provide the filter values, removing t
 Everything we know about the `event-filter` node is available [at this wiki page](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Event-Filter-Node)
 
 ## CMD-Factory
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/Factory.PNG)  
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/Factory.PNG)  
 The 'Create it for me' node
 
 This node takes various pieces of information, and produces a valid zwave-js command out of it. This node uses [JSONata](https://jsonata.org) expressions - so is extremely powerful!
