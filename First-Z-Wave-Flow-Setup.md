@@ -10,7 +10,7 @@ This page has a walk-through for:
 
 ### 1. `zwave-js` controller node setup
 
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/INTRO_ControllerSerialPort.png)  
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/INTRO_ControllerSerialPort.png)  
 
 The first thing which must be added is a `Controller Node` - this is where the USB port is selected pointing to your Z-Wave radio. Selecting a controller is the only required field, for a Raspberry Pi the serial port is usually `/dev/ttyACM0` - simply select this, deploy, and you'll be ready for the next steps! 
 
@@ -20,11 +20,11 @@ Hint: you will know the controller properly connected when the node's status tur
 
 Once your `Z-Wave JS Controller` node is set up and deployed, the next place you'll want to go is to the User Interface (UI) panel. The UI is where all of the Z-Wave specific things are handled including, including/excluding devices, network healing, firmware updates, and device setup. The UI is meant to aid in the Z-Wave setup process; it is not meant to be a normal place to go for simply controlling devices.
 
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/INTRO_UITopHalf.png) 
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/INTRO_UITopHalf.png) 
 
 The top half of the UI is all about your controller. Since this is about basics, simply click "Show Controller Options" then "Include/Exclude" to begin the process of adding your first device. Follow the on-screen instructions to add your device, use your preferred security settings or simply "no security" to get going quickly.
 
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/INTRO_UIBottomHalf.png) 
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/INTRO_UIBottomHalf.png) 
 
 The bottom half of the UI is all about the device currently selected in the top half. This is where you should give your device a name (and optional location). Additionally the device-specific config is available along with the ability to control your device manually.
 
@@ -32,7 +32,7 @@ The purpose of the UI is for testing and configuration. You can read more about 
 
 ### 3. Adding a `zwave-device` node
 
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/INTRO_DeviceNode.png) 
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/INTRO_DeviceNode.png) 
 
 The `zwave-device` node is a way to choose a set of one or more devices where you will send or receive messages. For this example we will point it a single device with a "Binary Switch" feature (an on/off device).
 
@@ -49,7 +49,7 @@ More details about device node and what it can do can be found [here](https://gi
 
 The `event-filter` node is used to filter and sort the various messages which may be set by a Z-Wave device. The `zwave-device` node will send *all* messages from the device, but if you are setting up an on/off switch you probably do not care what the devices LED indicator light settings are... This example is for a "Binary Switch" device.
 
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/INTRO_EventFilter.gif)  
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/INTRO_EventFilter.gif)  
 
 1. Add the `event-filter` to your flow and double click to edit it
 2. Click "Add Filter Set" to insert your first filter
@@ -66,7 +66,7 @@ The final step is to create a command which is sent *to* your Z-Wave device. The
 
 For this example, we will simply be sending a `msg.payload` containing either `true` or `false` into the `cmd-factory` node. The JSONata expression for the "Params" field will insert the `true` or `false` into the proper array format for the Binary Switch command class. Set up your node as shown here and you should be ready to test! 
 
-![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/INTRO_CommandFactory.png) 
+![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/INTRO_CommandFactory.png) 
 
 ### 6. Copyable flow
 
