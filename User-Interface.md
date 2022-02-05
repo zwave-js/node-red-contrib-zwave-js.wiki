@@ -7,4 +7,4 @@ it contains Interfaces for:
  - Inclusion/Exclusion/Heal actions
  - Basic Value Editing
 
-![User Interface](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/resources/GUIscreen.png)
+![User Interface](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/GUIscreen.png)
