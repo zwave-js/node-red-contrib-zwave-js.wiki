@@ -2,7 +2,6 @@
 * [Before you begin](getting-started#before-you-begin)
 * [Installing](getting-started#installing)
   * [From Command Line](getting-started#installing-from-command-line)
-  * [Home Assistant Users](getting-started#home-assistant-users)
 * [Example Flow](First-Z-Wave-Flow-Setup)
 
 ## [Node Types](node-types)
