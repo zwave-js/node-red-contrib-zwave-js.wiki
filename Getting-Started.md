@@ -42,8 +42,5 @@ Navigate to the `.node-red` directory and run the normal npm routines.
  - `npm install node-red-contrib-zwave-js@latest`
  - Restart Node-RED
 
-## Home Assistant Users
-This module is for Node RED. 👍 
-
 ## Now what?
 Either follow the wiki down or click [Here](First-Z-Wave-Flow-Setup) to obtain an example flow.
