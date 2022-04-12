@@ -1,16 +1,19 @@
 The Z-Wave JS Value API, is very much used to drive User Interfaces (as such, is used on the UI tab).  
 You can however, still use it via a message only protocol.
 
-It's a little more involved, and is generally not as straight forward to use.
-One benefit however, is that it confirms that Values are actually updated.
+We recommend using this API as apposed to the CCAPI.
 
 **Important Note**:  
 Values received from this API, are from a cache, and not directly from the device.  
 Of course the cache itself, is updated as and when Z-Wave devices send updates.
 
+The Value API works with `ValueID`'s. These ID's are **not** numerical ID's  
+They are objects, that uniquely identify to what CC, Endpoint and Property a value belongs to.
+
+You can obtain a ValueID for a property by double clicking the property title in the UI.
+
 ## getDefinedValueIDs
 Get the list of ValueIDs for a Node.  
-Note: The Value IDs them self, are not actually numerical values, they are objects, but are referred to as an ID.
 ```javascript
 let Message = {
     "payload": {
@@ -23,7 +26,6 @@ return Message
 ```
 ## getValueMetadata
 Get the metadata/structure of a Value.  
-Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
     "payload": {
@@ -37,7 +39,6 @@ return Message
 ```
 ## setValue
 Sets a Value.  
-Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
     "payload": {
@@ -51,7 +52,6 @@ return Message
 ```
 ## setValue (With options)
 Sets a Value, whilst adding some behavioural properties to it.  
-Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Options = {
     transitionDuration:"1m10s", // Multilevel Switch
@@ -69,7 +69,6 @@ return Message
 ```
 ## getValue
 Obtains a Value.  
-Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
     "payload": {
@@ -83,7 +82,6 @@ return Message
 ```
 ## pollValue
 Poll the device, causing a Cached Value to be updated.  
-Note: The ValueID is an object, and not a numerical value.
 ```javascript
 let Message = {
     "payload": {
