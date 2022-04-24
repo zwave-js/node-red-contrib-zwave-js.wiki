@@ -77,6 +77,7 @@ See the event table below, for all possible events:
 |VALUE_NOTIFICATION	|✓	|✓	|A Value Notification Was Received|
 |VALUE_UPDATED	|✓	|✓	|A Value Was Updated|
 |WAKE_UP	|✓	|	|A Node Has Woken Up|
+|WATCHDOG	|	|✓	|Serilaport Monitoring event|
 
 ## Outgoing Messages (messages from Node-RED sent to Z-wave)
 
