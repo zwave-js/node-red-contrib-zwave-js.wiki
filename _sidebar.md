@@ -38,6 +38,7 @@
 * [healNode](Controller-API#healNode)
 * [beginHealingNetwork](Controller-API#beginHealingNetwork)
 * [stopHealingNetwork](Controller-API#stopHealingNetwork)
+* [removeFailedNode](Controller-API#removefailednode)
 * [proprietaryFunction](Controller-API#proprietaryFunction)
 
 ## [Associations API](Associations-API)
