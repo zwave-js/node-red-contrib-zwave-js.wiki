@@ -1,6 +1,6 @@
-There are 4 node types which are installed with this contrib: `zwave-js`, `zwave-device`, `event-filter` and `cmd-factory`
+There are 4 node types which are installed with this contrib: `ZWave Controller`, `ZWave Device`, `Event Filter` and `CMD Factory`
 
-## ZWave-JS
+## ZWave Controller
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/ControllerNode.PNG)  
 This is the main node, it is the node that is responsible for everything, and also serves as the configuration for your USB Z-Wave radio.   This node is the **only** place to send or receive commands to/from the controller. The node can send commands to all of your devices. It will receive *all* commands from *all* of your devices. It accepts *all* commands (controller or device, using any API).  
 
@@ -9,7 +9,7 @@ Note: Only 1 copy of this node can be deployed.
 
 More information about the controller node and it's configuration is available [here](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Controller-Node-Setup)
 
-## ZWave-Device
+## ZWave Device
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/DeviceNode.PNG)  
 The Swiss army knife!
 
@@ -27,7 +27,7 @@ Like the main node, double click it to configure.
 
 Note: `zwave-device` only supports device specific commands - either [CC API](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/CC-API) or [Value API](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Value-API).  
 
-## Event-Filter
+## Event Filter
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/FilterNode.PNG)  
 A much much bigger Swiss army knife
 
@@ -39,7 +39,7 @@ The UI panel on the right - can be used to provide the filter values, removing t
 
 Everything we know about the `event-filter` node is available [at this wiki page](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Event-Filter-Node)
 
-## CMD-Factory
+## CMD Factory
 ![Image](https://raw.githubusercontent.com/zwave-js/node-red-contrib-zwave-js/main/GHImages/Factory.PNG)  
 The 'Create it for me' node
 
