@@ -5,7 +5,6 @@ There are 4 node types which are installed with this contrib: `ZWave Controller`
 This is the main node, it is the node that is responsible for everything, and also serves as the configuration for your USB Z-Wave radio.   This node is the **only** place to send or receive commands to/from the controller. The node can send commands to all of your devices. It will receive *all* commands from *all* of your devices. It accepts *all* commands (controller or device, using any API).  
 
 To configure it, drag the node to your flow, double click, and choose (at least) your USB serial port address/name.
-Note: Only 1 copy of this node can be deployed.
 
 More information about the controller node and it's configuration is available [here](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/Controller-Node-Setup)
 
