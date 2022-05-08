@@ -1,5 +1,9 @@
 The Z-Wave JS CC API, is a no fuss, to the point and easy to use API.  
 You can think of this API as a low level approach to the driver.  
+
+It however, has one major drawback - it does not keep the UI, or local values upto date, unless value changes are responded to with, an unsolicited value update. For this reason, it's use should only be relied upon, if absolutely necessary.
+
+for normal use, we recommend the [Value API](Value-API)
  
  - Set the `cc`
  - Set the CC `method`
