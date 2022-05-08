@@ -10,6 +10,7 @@ The event messages coming "out" of a z-wave node will have the following shape.
 ```json
 {
   "payload": {
+    "networkId": 1,
     "node": 10,
     "event": "SOME_EVENT",
     "object": {},
@@ -20,6 +21,8 @@ The event messages coming "out" of a z-wave node will have the following shape.
 
 The contents of `object` differs between the type of `event`, an object may not even be provided, if no data is to be utilized.  
 The same can be said for `node`, if the event is not node specific, then it will not be provided.
+
+`netwokrId`, denotes the source network
 
 Detailing all object types might make for some unpleasant reading; it is best to attach a debug node to simply watch the messages as they are emitted. This will help you learn the functionality of your device.
 
