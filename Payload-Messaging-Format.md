@@ -28,7 +28,7 @@ Detailing all object types might make for some unpleasant reading; it is best to
 
 Below is a table, detailing the common event types that you will likely be interested in.
 The ticks represent if a node ID is included and / or some structured object.
-There are too many event types to list, but those listed below, will allow you to respond to automation decisions
+There are too many event types to list, but those listed below, will allow you to respond with automation decisions.
 
 ## Event Table
 
