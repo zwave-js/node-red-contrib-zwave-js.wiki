@@ -35,6 +35,7 @@ There are too many event types to list, but those listed below, will allow you t
 |event	|node	|object	|Meaning|
 | --------------------------- | ---------- | --------- | --------------------------------- | 
 |ALL_NODES_READY	|	|	|Zwave JS sent "all nodes ready" status|
+|GET_VALUE_RESPONSE |✓   |✓     | Response to getValue|
 |SLEEP	|✓	|	|A Node Has Gone To Sleep|
 |VALUE_DB	|	|✓	|Response to getValueDB|
 |VALUE_ID_LIST	|✓	|✓	|Response to getDefinedValueIDs|
