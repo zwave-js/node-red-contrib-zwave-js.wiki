@@ -5,6 +5,19 @@ Whilst _most_ of the below, can be achieved using the User Interface Tab, the Us
 
 **Note!** Not all methods are documented, as they should be left to the User Interface.
 
+## getPowerlevel
+Obtains the RF power level
+```javascript
+let Message = {
+    payload: {
+        mode: "ControllerAPI",
+        method: "getPowerlevel"
+    }
+}
+return Message
+```
+
+
 ## getRFRegion
 Obtains the RF Region of your USB Stick
 ```javascript
