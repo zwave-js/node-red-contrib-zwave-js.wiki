@@ -3,8 +3,6 @@ Its responsible for healing your network as an example.
 
 Whilst _most_ of the below, can be achieved using the User Interface Tab, the User Interface its self, is making use of the below.
 
-**Note!** Not all methods are documented, as they should be left to the User Interface.
-
 ## getPowerlevel
 Obtains the RF power level
 ```javascript
