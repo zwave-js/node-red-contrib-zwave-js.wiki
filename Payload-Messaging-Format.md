@@ -26,54 +26,14 @@ The same can be said for `node`, if the event is not node specific, then it will
 
 Detailing all object types might make for some unpleasant reading; it is best to attach a debug node to simply watch the messages as they are emitted. This will help you learn the functionality of your device.
 
-See the event table below, for all possible events:
+Below is a table, detailing the common event types that you will likely be interested it.
+the ticks represent if a node ID is included and / or some structured object 
 
 ## Event Table
 
 |event	|node	|object	|Meaning|
 | --------------------------- | ---------- | --------- | --------------------------------- | 
-|ALL_ASSOCIATION_GROUPS	|✓	|✓	|Response to getAllAssociations|
-|ALL_ASSOCIATIONS	|✓	|✓	|Response to getAllAssociations|
-|ALL_ASSOCIATIONS_REMOVED	|✓	|	|All Associations Were Removed|
 |ALL_NODES_READY	|	|	|Zwave JS sent "all nodes ready" status|
-|ASSOCIATION_GROUPS	|✓	|✓	|Response to getAssociations|
-|ASSOCIATIONS	|✓	|✓	|Response to getAssociations|
-|ASSOCIATIONS_ADDED	|✓	|	|Associations Were Added|
-|ASSOCIATIONS_REMOVED	|✓	|	|Associations Were Removed|
-|CONTROLER_STATISTICS	|	|✓	|Response to getControllerStatistics|
-|CONTROLLER_RESET_COMPLETE	|	|	|The controller was reset|
-|CURRENT_RF_REGION	|	|✓	|Response to getRFRegion|
-|EXCLUSION_FAILED	|	|✓	|Exclude Failed|
-|EXCLUSION_STARTED	|	|	|Exclude Mode Started|
-|EXCLUSION_STOPPED	|	|	|Exclude Mode Stopped|
-|FIRMWARE_UPDATE_ABORTED	|✓	|	|Firmware Update Aborted|
-|FIRMWARE_UPDATE_FINISHED	|✓	|✓	|Firmware Update finished|
-|FIRMWARE_UPDATE_STARTED	|✓	|✓	|Firmware Update Started|
-|GET_VALUE_METADATA_RESPONSE	|✓	|✓	|Response to getValueMetadata|
-|GET_VALUE_RESPONSE	|✓	|✓	|Response to getValue|
-|HEALTH_CHECK_RESULT    |       |✓      |Node Health Check Result|  
-|HEAL_NETWORK_DONE	|	|✓	|Done Healing Network|
-|INCLUSION_FAILED	|	|✓	|Include Failed|
-|INCLUSION_STARTED	|	|✓	|Include Mode Started|
-|INCLUSION_STOPPED	|	|	|Include Mode Stopped|
-|INTERVIEW_COMPLETED	|✓	|	|The node has been interviewed|
-|INTERVIEW_FAILED	|✓	|✓	|Could not interview node|
-|INTERVIEW_STARTED	|✓	|	|Node interview started|
-|NETWORK_HEAL_STARTED	|	|	|Started Healing Network|
-|NETWORK_HEAL_STOPPED	|	|	|Stopped Healing Network|
-|NODE_ADDED	|✓	|	|A Node Was Added|
-|NODE_HEAL_FINISHED	|✓	|✓	|Finished Healing A Node|
-|NODE_HEAL_STARTED	|✓	|	|Started Healing A Node|
-|NODE_KEEP_AWAKE	|✓	|✓	|Response to keepNodeAwake|
-|NODE_LIST	|	|✓	|Response to getNodes|
-|NODE_LOCATION_SET	|✓	|	|Node location was set|
-|NODE_NAME_SET	|✓	|	|Node name was set|
-|NODE_NEIGHBORS	|✓	|✓	|Response to getNodeNeighbors|
-|NODE_REMOVED	|✓	|	|A Node Was Removed|
-|NODE_STATISTICS	|	|✓	|Response to getNodeStatistics|
-|NOTIFICATION	|✓	|✓	|A Notification Was Received|
-|RF_REGION_SET	|	|✓	|Response to setRFRegion|
-|RF_STATUS	|	|✓	|Response to toggleRF|
 |SLEEP	|✓	|	|A Node Has Gone To Sleep|
 |VALUE_DB	|	|✓	|Response to getValueDB|
 |VALUE_ID_LIST	|✓	|✓	|Response to getDefinedValueIDs|
