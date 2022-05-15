@@ -39,6 +39,7 @@ There are too many event types to list, but those listed below, will allow you t
 |GET_VALUE_METADATA_RESPONSE|✓   |	✓	|Response to getValueMetadata|
 |SLEEP	|✓	|	|A Node Has Gone To Sleep|
 |NODE_LIST|     |✓      |Response to getNodes|
+|NOTIFICATION |✓     |✓      |A Notification Was Received|
 |VALUE_DB	|	|✓	|Response to getValueDB|
 |VALUE_ID_LIST	|✓	|✓	|Response to getDefinedValueIDs|
 |VALUE_NOTIFICATION	|✓	|✓	|A Value Notification Was Received|
