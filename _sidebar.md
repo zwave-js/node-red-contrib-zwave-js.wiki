@@ -23,6 +23,7 @@
 
 
 ## [Controller API](Controller-API)
+* [getPowerlevel](Controller-API#getPowerlevel)
 * [getRFRegion](Controller-API#getRFRegion)
 * [toggleRF](Controller-API#toggleRF)
 * [getNodes](Controller-API#getNodes)
