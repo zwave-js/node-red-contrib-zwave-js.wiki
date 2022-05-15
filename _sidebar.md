@@ -18,7 +18,7 @@
 
 ## [Payload Messaging Format](Payload-Messaging-Format)
 * [Incoming Messages](Payload-Messaging-Format#incoming-messages-messages-from-z-wave-into-node-red)
-  * [Event Table](Payload-Messaging-Format#event-table)
+  * [Common Events Table](Payload-Messaging-Format#Common-events-table)
 * [Outgoing Messages](Payload-Messaging-Format#outgoing-messages-messages-from-node-red-sent-to-z-wave)
 
 
