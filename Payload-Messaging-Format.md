@@ -36,7 +36,7 @@ There are too many event types to list, but those listed below, will allow you t
 | --------------------------- | ---------- | --------- | --------------------------------- | 
 |ALL_NODES_READY	|	|	|Zwave JS sent "all nodes ready" status|
 |GET_VALUE_RESPONSE |✓   |✓     | Response to getValue|
-|GET_VALUE_METADATA_RESPONSE|✓.   |	✓	|Response to getValueMetadata|
+|GET_VALUE_METADATA_RESPONSE|✓   |	✓	|Response to getValueMetadata|
 |SLEEP	|✓	|	|A Node Has Gone To Sleep|
 |NODE_LIST|     |✓      |Response to getNodes|
 |VALUE_DB	|	|✓	|Response to getValueDB|
