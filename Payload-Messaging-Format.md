@@ -26,8 +26,9 @@ The same can be said for `node`, if the event is not node specific, then it will
 
 Detailing all object types might make for some unpleasant reading; it is best to attach a debug node to simply watch the messages as they are emitted. This will help you learn the functionality of your device.
 
-Below is a table, detailing the common event types that you will likely be interested it.
-the ticks represent if a node ID is included and / or some structured object 
+Below is a table, detailing the common event types that you will likely be interested in.
+The ticks represent if a node ID is included and / or some structured object.
+There are too many event types to list, but those listed below, will allow you to respond to automation decisions
 
 ## Event Table
 
