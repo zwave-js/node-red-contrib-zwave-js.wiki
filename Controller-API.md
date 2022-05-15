@@ -3,31 +3,7 @@ Its responsible for healing your network as an example.
 
 Whilst _most_ of the below, can be achieved using the User Interface Tab, the User Interface its self, is making use of the below.
 
-## beginFirmwareUpdate
-Update the Firmware for a ZWave Device
-```javascript
-let Message = {
-    payload: {
-        mode: "ControllerAPI",
-        method: "beginFirmwareUpdate",
-        params: [<NodeID>, <TargetChipID>, <FileName>, <DataBuffer>]
-    }
-}
-return Message
-```
-
-## abortFirmwareUpdate
-Aborts a firmware update
-```javascript
-let Message = {
-    payload: {
-        mode: "ControllerAPI",
-        method: "abortFirmwareUpdate",
-        params: [<NodeID>]
-    }
-}
-return Message
-```
+**Note!** Not all methods are documented, as they should be left to the User Interface.
 
 ## getRFRegion
 Obtains the RF Region of your USB Stick
@@ -36,20 +12,6 @@ let Message = {
     payload: {
         mode: "ControllerAPI",
         method: "getRFRegion"
-    }
-}
-return Message
-```
-
-## setRFRegion
-Sets the RF Region of your USB Stick.  
-Go [Here](https://zwave-js.github.io/node-zwave-js/#/api/controller?id=configuring-the-z-wave-radio) for a list of regions
-```javascript
-let Message = {
-    payload: {
-        mode: "ControllerAPI",
-        method: "setRFRegion",
-        params: ["Europe"]
     }
 }
 return Message
@@ -147,19 +109,6 @@ let Message = {
 }
 return Message
 ```
-
-## hardReset
-Resets your USB Z-Wave stick
-```javascript
-let Message = {
-    payload: {
-        mode: "ControllerAPI",
-        method: "hardReset"
-    }
-}
-return Message
-```
-
 ## healNode
 Heals an Individual node
 ```javascript
