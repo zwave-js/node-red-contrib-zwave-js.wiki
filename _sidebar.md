@@ -23,10 +23,7 @@
 
 
 ## [Controller API](Controller-API)
-* [beginFirmwareUpdate](Controller-API#beginFirmwareUpdate)
-* [abortFirmwareUpdate](Controller-API#abortFirmwareUpdate)
 * [getRFRegion](Controller-API#getRFRegion)
-* [setRFRegion](Controller-API#setRFRegion)
 * [toggleRF](Controller-API#toggleRF)
 * [getNodes](Controller-API#getNodes)
 * [keepNodeAwake](Controller-API#keepNodeAwake)
@@ -34,7 +31,6 @@
 * [setNodeName](Controller-API#setNodeName)
 * [setNodeLocation](Controller-API#setNodeLocation)
 * [refreshInfo](Controller-API#refreshInfo)
-* [hardReset](Controller-API#hardReset)
 * [healNode](Controller-API#healNode)
 * [beginHealingNetwork](Controller-API#beginHealingNetwork)
 * [stopHealingNetwork](Controller-API#stopHealingNetwork)
