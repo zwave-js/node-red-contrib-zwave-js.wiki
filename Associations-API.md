@@ -13,7 +13,7 @@ Obtains the Association Groups, for the specified Address
 ```javascript
 let Message = {
     payload: {
-        mode: "ControllerAPI",
+        mode: "AssociationsAPI",
         method: "getAssociationGroups",
         params: [<AssociationAddress>]
     }
@@ -26,7 +26,7 @@ Obtains all the Association Groups, for the specified node
 ```javascript
 let Message = {
     payload: {
-        mode: "ControllerAPI",
+        mode: "AssociationsAPI",
         method: "getAllAssociationGroups",
         params: [<NodeID>]
     }
@@ -39,7 +39,7 @@ Obtains the current Associations, for the specified address
 ```javascript
 let Message = {
     payload: {
-        mode: "ControllerAPI",
+        mode: "AssociationsAPI",
         method: "getAssociations",
         params: [<AssociationAddress>]
     }
@@ -52,7 +52,7 @@ Obtains all the Associations, for the specified node
 ```javascript
 let Message = {
     payload: {
-        mode: "ControllerAPI",
+        mode: "AssociationsAPI",
         method: "getAllAssociations",
         params: [<NodeID>]
     }
@@ -65,7 +65,7 @@ Adds the collection of Associations, to the specified address and Group ID
 ```javascript
 let Message = {
     payload: {
-        mode: "ControllerAPI",
+        mode: "AssociationsAPI",
         method: "addAssociations",
         params: [<AssociationAddress>,<GroupID>,[<AssociationAddress>,<AssociationAddress>]]
     }
@@ -78,7 +78,7 @@ Removes the the collection of Associations from the Association Address and Grou
 ```javascript
 let Message = {
     payload: {
-        mode: "ControllerAPI",
+        mode: "AssociationsAPI",
         method: "removeAssociations",
         params: [<AssociationAddress>,<GroupID>,[<AssociationAddress>,<AssociationAddress>]]
     }
@@ -91,7 +91,7 @@ Removes the specified node, form all associations
 ```javascript
 let Message = {
     payload: {
-        mode: "ControllerAPI",
+        mode: "AssociationsAPI",
         method: "removeNodeFromAllAssociations",
         params: [<NodeID>]
     }
