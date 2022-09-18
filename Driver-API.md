@@ -38,6 +38,18 @@ let Message = {
 return Message
 ```
 
+## getLastEvents
+Get last event timestamps for all your nodes
+```javascript
+let Message = {
+    "payload": {
+        "mode": "DriverAPI",
+        "method": "getLastEvents",
+    }
+}
+return Message
+```
+
 ## checkLifelineHealth
 
 Checks the health of the connection between the controller and this node and returns the results. The test is done in multiple rounds, which can be configured using the UI or the second parameter when called manually (default: 5). This can take a few minutes to complete, and will increase the more rounds you specify.
