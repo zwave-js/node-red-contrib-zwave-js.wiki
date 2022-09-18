@@ -51,6 +51,7 @@
 * [getValueDB](Driver-API#getValueDB)
 * [getControllerStatistics](Driver-API#getControllerStatistics)
 * [getNodeStatistics](Driver-API#getNodeStatistics)
+* [getLastEvents](Driver-API#getLastEvents)
 * [checkLifelineHealth](Driver-API#checklifelinehealth)
 
 
