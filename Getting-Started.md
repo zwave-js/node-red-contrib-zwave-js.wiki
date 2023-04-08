@@ -30,6 +30,12 @@ Host specific requirements:
    - Visual C++ Build Environment/tools (Visual Studio Community will do the trick)
    - Set NPM Visual Studio version `npm config set msvs_version 20##`
 
+
+Lastly, If your running Node RED under the standard `pi` user, you may need to add the `pi` user to the correct group.
+```
+sudo usermod -a -G dialout pi
+```
+
 ## Installing
 Installing the node, is no different to installing other Node-RED modules - just use the palette manager.  
 The install process might take a minute or 2, as it will build some native Node.js Modules (the serialports package).  
