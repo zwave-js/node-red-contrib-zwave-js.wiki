@@ -31,7 +31,7 @@ Host specific requirements:
    - Set NPM Visual Studio version `npm config set msvs_version 20##`
 
   
-Lastly, If your running Node RED under a standard user, say `pi` on a Raspberry Pi, you may need to add the `pi` user to the correct group.
+Lastly, If your running Node RED under a standard user, say `pi` on a Raspberry Pi, you may need to add the `pi` user to the correct group, in order to access the serial ports.
 ```
 sudo usermod -a -G dialout pi
 ```
