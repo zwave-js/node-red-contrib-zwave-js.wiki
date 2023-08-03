@@ -1,7 +1,7 @@
 So! you have taken the bait. Lets turn you into a pro with **node-red-contrib-zwave-js**
 
 ## Before you begin
-This **IS NOT** a node that will work with HA's Z-Wave infrastructure - its a node that manages all aspects of Z-Wave directly in Node RED, with its own UI using the same backend library (zwave-js) that HA also uses, so if your planning to use this to control HA's Z-Wave network, then this node isn't for you.
+This **IS NOT** a node that will work with HA's Z-Wave infrastructure - its a node that manages all aspects of Z-Wave directly in Node RED, with its own [UI](https://github.com/zwave-js/node-red-contrib-zwave-js/wiki/User-Interface) using the same backend library (zwave-js) that HA also uses, so if your planning to use this to control HA's Z-Wave network, then this node isn't for you.
 
 
 Please ensure your system meets or exceeds these requirements:
